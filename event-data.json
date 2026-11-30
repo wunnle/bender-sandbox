@@ -1,10 +1,10 @@
 {
   "city": "Istanbul",
   "timezone": "Europe/Istanbul",
-  "lastUpdated": "2026-11-29",
+  "lastUpdated": "2026-11-30",
   "range": {
-    "start": "2026-11-29",
-    "end": "2026-12-18"
+    "start": "2026-11-30",
+    "end": "2026-12-19"
   },
   "preferences": {
     "owned_events_visible": true,
@@ -14,431 +14,6 @@
     "excluded_artists": []
   },
   "events": [
-    {
-      "days": [
-        "2026-11-29"
-      ],
-      "title": "Vahşi At Dokuz",
-      "kind": "film",
-      "time": "11:30, 18:45",
-      "times": [
-        "11:30",
-        "18:45"
-      ],
-      "venue": "Caddebostan CKM Sineması",
-      "area": "Kadıköy",
-      "price": "price unavailable",
-      "url": "https://biletinial.com/tr-tr/sinema/vahsi-at-dokuz?cinemaBranchId=8773",
-      "availability": "listed",
-      "owned": false,
-      "formats": [
-        "Türkçe Altyazılı"
-      ],
-      "note": "Session times listed; ticket price and seat availability not verified.",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/vahsi-at-dokuz-20261027168172e3415de25694f498e0f44c5d99c8f05.png"
-    },
-    {
-      "days": [
-        "2026-11-29"
-      ],
-      "title": "Küçük Mamut",
-      "kind": "film",
-      "time": "11:45, 13:30",
-      "times": [
-        "11:45",
-        "13:30"
-      ],
-      "venue": "Caddebostan CKM Sineması",
-      "area": "Kadıköy",
-      "price": "price unavailable",
-      "url": "https://biletinial.com/tr-tr/sinema/kucuk-mamut?cinemaBranchId=8773",
-      "availability": "listed",
-      "owned": false,
-      "formats": [
-        "Türkçe Dublaj"
-      ],
-      "note": "Session times listed; ticket price and seat availability not verified.",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/kucuk-mamut-202610715173005acc2e0fb7740cca9d98239d88a5cb3.jpg"
-    },
-    {
-      "days": [
-        "2026-11-29"
-      ],
-      "title": "Zor Baba 4",
-      "kind": "film",
-      "time": "12:15, 14:30, 16:45, 19:00, 21:15",
-      "times": [
-        "12:15",
-        "14:30",
-        "16:45",
-        "19:00",
-        "21:15"
-      ],
-      "venue": "Caddebostan CKM Sineması",
-      "area": "Kadıköy",
-      "price": "price unavailable",
-      "url": "https://biletinial.com/tr-tr/sinema/zor-baba-4?cinemaBranchId=8773",
-      "availability": "listed",
-      "owned": false,
-      "formats": [
-        "Türkçe Altyazılı"
-      ],
-      "note": "Session times listed; ticket price and seat availability not verified.",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/zor-baba-4-20261027158484cdf0649ed784224b95f3f3ec0826c01.png"
-    },
-    {
-      "days": [
-        "2026-11-29"
-      ],
-      "title": "İdeal Koca",
-      "kind": "film",
-      "time": "12:30, 14:45, 17:00, 19:15, 21:30",
-      "times": [
-        "12:30",
-        "14:45",
-        "17:00",
-        "19:15",
-        "21:30"
-      ],
-      "venue": "Caddebostan CKM Sineması",
-      "area": "Kadıköy",
-      "price": "price unavailable",
-      "url": "https://biletinial.com/tr-tr/sinema/ideal-koca?cinemaBranchId=8773",
-      "availability": "listed",
-      "owned": false,
-      "formats": [
-        "Türkçe Altyazılı"
-      ],
-      "note": "Session times listed; ticket price and seat availability not verified.",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ideal-koca-202610301753604dadc4954ef4690b6916830fc4c11e8.png"
-    },
-    {
-      "title": "Maşa ile Koca Ayı Sürpriz Gösteri",
-      "days": [
-        "2026-11-29"
-      ],
-      "kind": "theatre",
-      "time": "13:00",
-      "venue": "Kadıköy Eğitim Sahnesi",
-      "area": "Kadıköy",
-      "price": "756 ₺",
-      "url": "https://biletinial.com/tr-tr/tiyatro/masa-ile-koca-ayi-muzikali-etkinligi/18523011",
-      "availability": "available",
-      "source": "https://biletinial.com/tr-tr/tiyatro/masa-ile-koca-ayi-muzikali-etkinligi",
-      "owned": false,
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/masa-ile-koca-ayi-surpriz-gosteri-2026128151659e567277e3144a5c8c4592d7319b0e48.jpg"
-    },
-    {
-      "title": "Pezzettino",
-      "days": [
-        "2026-11-29"
-      ],
-      "kind": "theatre",
-      "time": "13:00",
-      "venue": "Caddebostan Kültür Merkezi B Salonu",
-      "area": "Kadıköy",
-      "price": "822 ₺",
-      "url": "https://biletinial.com/tr-tr/tiyatro/pezzettino-atta-fest/18799707",
-      "availability": "available",
-      "source": "https://biletinial.com/tr-tr/tiyatro/pezzettino-atta-fest",
-      "owned": false,
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/pezzettino-2023111310121401e1b5bd5f5349f5a6f1412708b35f0a.jpg"
-    },
-    {
-      "days": [
-        "2026-11-29"
-      ],
-      "title": "Ben, Rocky",
-      "kind": "film",
-      "time": "13:50",
-      "venue": "Kadıköy Sineması",
-      "area": "Kadıköy",
-      "price": "price unavailable",
-      "url": "https://biletinial.com/tr-tr/sinema/ben-rocky?cinemaBranchId=5603",
-      "availability": "listed",
-      "owned": false,
-      "formats": [
-        "Türkçe Altyazılı"
-      ],
-      "note": "Session times listed; ticket price and seat availability not verified.",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ben-rocky-20261191116216fd6e5db97684b6bae36b2290e1c5012.png"
-    },
-    {
-      "days": [
-        "2026-11-29"
-      ],
-      "title": "Mutter: Bir Annenin Hatıra Defteri",
-      "kind": "film",
-      "time": "13:50",
-      "venue": "Kadıköy Sineması",
-      "area": "Kadıköy",
-      "price": "price unavailable",
-      "url": "https://biletinial.com/tr-tr/sinema/mutter-bir-annenin-hatira-defteri?cinemaBranchId=5603",
-      "availability": "listed",
-      "owned": false,
-      "formats": [
-        "Türkçe"
-      ],
-      "note": "Session times listed; ticket price and seat availability not verified.",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/mutter-bir-annenin-hatira-defteri-202611294559b0e99f6162ee49469a0b6feb5b62b119.jpeg"
-    },
-    {
-      "title": "Atta Festival: Hikâyesini Değiştirmek İsteyen Kedi",
-      "days": [
-        "2026-11-29"
-      ],
-      "kind": "theatre",
-      "time": "14:00",
-      "venue": "Caddebostan Kültür Merkezi Büyük Salon",
-      "area": "Kadıköy",
-      "price": "1.315 ₺",
-      "url": "https://biletinial.com/tr-tr/tiyatro/atta-festival-hikayesini-degistirmek-isteyen-kedi/18766877",
-      "availability": "available",
-      "source": "https://biletinial.com/tr-tr/tiyatro/atta-festival-hikayesini-degistirmek-isteyen-kedi",
-      "owned": false,
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/atta-festival-hikyesini-degistirmek-isteyen-kedi-2026101917646bf24fbf4023241dbb9e79dde5ac8f192.jpeg"
-    },
-    {
-      "days": [
-        "2026-11-29"
-      ],
-      "title": "Buruk Noel",
-      "kind": "film",
-      "time": "14:00",
-      "venue": "Caddebostan CKM Sineması",
-      "area": "Kadıköy",
-      "price": "price unavailable",
-      "url": "https://biletinial.com/tr-tr/sinema/buruk-noel?cinemaBranchId=8773",
-      "availability": "listed",
-      "owned": false,
-      "formats": [
-        "Türkçe Altyazılı"
-      ],
-      "note": "Session times listed; ticket price and seat availability not verified.",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/buruk-noel-202679144526cbe33f1e05b7404eb5f3026009e9d03d.png"
-    },
-    {
-      "title": "Pezzettino",
-      "days": [
-        "2026-11-29"
-      ],
-      "kind": "theatre",
-      "time": "15:00",
-      "venue": "Caddebostan Kültür Merkezi B Salonu",
-      "area": "Kadıköy",
-      "price": "822 ₺",
-      "url": "https://biletinial.com/tr-tr/tiyatro/pezzettino-atta-fest/18799718",
-      "availability": "available",
-      "source": "https://biletinial.com/tr-tr/tiyatro/pezzettino-atta-fest",
-      "owned": false,
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/pezzettino-2023111310121401e1b5bd5f5349f5a6f1412708b35f0a.jpg"
-    },
-    {
-      "title": "Pinkfong Baby Shark Live Show",
-      "days": [
-        "2026-11-29"
-      ],
-      "kind": "theatre",
-      "time": "15:00",
-      "venue": "Kadıköy Eğitim Sahnesi",
-      "area": "Kadıköy",
-      "price": "648 ₺",
-      "url": "https://biletinial.com/tr-tr/tiyatro/baby-shark-lisansli-gosteri/18523027",
-      "availability": "available",
-      "source": "https://biletinial.com/tr-tr/tiyatro/baby-shark-lisansli-gosteri",
-      "owned": false,
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/pinkfong-baby-shark-live-show-odul-toreni-202592410334746f7b915262044998010f243e0f2752f.jpg"
-    },
-    {
-      "days": [
-        "2026-11-29"
-      ],
-      "title": "En Sevdiğim",
-      "kind": "film",
-      "time": "15:30",
-      "venue": "Caddebostan CKM Sineması",
-      "area": "Kadıköy",
-      "price": "price unavailable",
-      "url": "https://biletinial.com/tr-tr/sinema/en-sevdigim?cinemaBranchId=8773",
-      "availability": "listed",
-      "owned": false,
-      "formats": [
-        "Türkçe Altyazılı"
-      ],
-      "note": "Session times listed; ticket price and seat availability not verified.",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/en-sevdigim-20269151633015c661b1497642b8afe0f3fbd8015601.png"
-    },
-    {
-      "days": [
-        "2026-11-29"
-      ],
-      "title": "İdeal Koca",
-      "kind": "film",
-      "time": "15:40",
-      "venue": "Kadıköy Sineması",
-      "area": "Kadıköy",
-      "price": "price unavailable",
-      "url": "https://biletinial.com/tr-tr/sinema/ideal-koca?cinemaBranchId=5603",
-      "availability": "listed",
-      "owned": false,
-      "formats": [
-        "Türkçe Altyazılı"
-      ],
-      "note": "Session times listed; ticket price and seat availability not verified.",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ideal-koca-202610301753604dadc4954ef4690b6916830fc4c11e8.png"
-    },
-    {
-      "title": "Bir Kadının Kavgaları ve Dönüşümleri",
-      "days": [
-        "2026-11-29"
-      ],
-      "kind": "theatre",
-      "time": "16:00",
-      "venue": "Moda Sahnesi Büyük Salon",
-      "area": "Kadıköy",
-      "price": "720 ₺",
-      "url": "https://biletinial.com/tr-tr/tiyatro/bir-kadinin-kavgalari-ve-donusumleri/18833573",
-      "availability": "available",
-      "source": "https://biletinial.com/tr-tr/tiyatro/bir-kadinin-kavgalari-ve-donusumleri",
-      "owned": false,
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/bir-kadinin-kavgalari-ve-donusumleri-202510295836f19fc49b5b8546f28f9c5d252f0f7c05.jpg"
-    },
-    {
-      "days": [
-        "2026-11-29"
-      ],
-      "title": "Kağıttan Kaplan",
-      "kind": "film",
-      "time": "16:15",
-      "venue": "Kadıköy Sineması",
-      "area": "Kadıköy",
-      "price": "price unavailable",
-      "url": "https://biletinial.com/tr-tr/sinema/kagittan-kaplan?cinemaBranchId=5603",
-      "availability": "listed",
-      "owned": false,
-      "formats": [
-        "Türkçe Altyazılı"
-      ],
-      "note": "Session times listed; ticket price and seat availability not verified.",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/kagittan-kaplan-2026102114715d26afffaadc64cc38240382a2a7df552.jpg"
-    },
-    {
-      "days": [
-        "2026-11-29"
-      ],
-      "title": "Artakalan",
-      "kind": "film",
-      "time": "16:15, 21:15",
-      "times": [
-        "16:15",
-        "21:15"
-      ],
-      "venue": "Caddebostan CKM Sineması",
-      "area": "Kadıköy",
-      "price": "price unavailable",
-      "url": "https://biletinial.com/tr-tr/sinema/artakalan?cinemaBranchId=8773",
-      "availability": "listed",
-      "owned": false,
-      "formats": [
-        "Türkçe"
-      ],
-      "note": "Session times listed; ticket price and seat availability not verified.",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/artakalan-202610201632115a0c703eef664920bd44f3d3ee8d20ac.png"
-    },
-    {
-      "days": [
-        "2026-11-29"
-      ],
-      "title": "Artakalan",
-      "kind": "film",
-      "time": "17:30, 21:30",
-      "times": [
-        "17:30",
-        "21:30"
-      ],
-      "venue": "Kadıköy Sineması",
-      "area": "Kadıköy",
-      "price": "price unavailable",
-      "url": "https://biletinial.com/tr-tr/sinema/artakalan?cinemaBranchId=5603",
-      "availability": "listed",
-      "owned": false,
-      "formats": [
-        "Türkçe"
-      ],
-      "note": "Session times listed; ticket price and seat availability not verified.",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/artakalan-202610201632115a0c703eef664920bd44f3d3ee8d20ac.png"
-    },
-    {
-      "days": [
-        "2026-11-29"
-      ],
-      "title": "Ben, Rocky",
-      "kind": "film",
-      "time": "18:15, 21:00",
-      "times": [
-        "18:15",
-        "21:00"
-      ],
-      "venue": "Caddebostan CKM Sineması",
-      "area": "Kadıköy",
-      "price": "price unavailable",
-      "url": "https://biletinial.com/tr-tr/sinema/ben-rocky?cinemaBranchId=8773",
-      "availability": "listed",
-      "owned": false,
-      "formats": [
-        "Türkçe Altyazılı"
-      ],
-      "note": "Session times listed; ticket price and seat availability not verified.",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ben-rocky-20261191116216fd6e5db97684b6bae36b2290e1c5012.png"
-    },
-    {
-      "title": "Gökhan Ünver Stand Up",
-      "days": [
-        "2026-11-29"
-      ],
-      "kind": "stand-up",
-      "time": "20:00",
-      "venue": "Kadıköy Eğitim Sahnesi",
-      "area": "Kadıköy",
-      "price": "1.250 ₺",
-      "url": "https://biletinial.com/tr-tr/tiyatro/gokhan-unver/18760519",
-      "availability": "available",
-      "source": "https://biletinial.com/tr-tr/tiyatro/gokhan-unver",
-      "owned": false,
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/gokhan-unver-stand-up-20269162155529eb72b1666d142c8b020fbe405876e63.jpg"
-    },
-    {
-      "title": "İclal Aydın Ama Değil, RAĞMEN",
-      "days": [
-        "2026-11-29"
-      ],
-      "kind": "theatre",
-      "time": "20:30",
-      "venue": "Caddebostan Kültür Merkezi Büyük Salon",
-      "area": "Kadıköy",
-      "price": "767 ₺",
-      "url": "https://biletinial.com/tr-tr/tiyatro/ama-degil-ragmen/18691824",
-      "availability": "available",
-      "source": "https://biletinial.com/tr-tr/tiyatro/ama-degil-ragmen",
-      "owned": false,
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ama-degil-ragmen-202510211525634ccae40649b43c28f3a1a2a21cebf2c.jpg"
-    },
-    {
-      "title": "Macbeth: Bir Dans Tiyatrosu Yorumu",
-      "days": [
-        "2026-11-29"
-      ],
-      "kind": "theatre",
-      "time": "20:30",
-      "venue": "Tiyatro Akla Kara Kadıköy Sahnesi",
-      "area": "Kadıköy",
-      "price": "1.400 ₺",
-      "url": "https://biletinial.com/tr-tr/tiyatro/macbeth-bir-dans-tiyatrosu-yorumu/18800754",
-      "availability": "available",
-      "source": "https://biletinial.com/tr-tr/tiyatro/macbeth-bir-dans-tiyatrosu-yorumu",
-      "owned": false,
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/macbeth-bir-dans-tiyatrosu-yorumu-202610271445551cc3f6c4e722462285c1591f30d94729.png"
-    },
     {
       "days": [
         "2026-11-30"
@@ -2656,70 +2231,70 @@
   ],
   "cinemas": [],
   "omitted_records": 0,
-  "research_note": "Biletinial preferred venues swept by scripts/istanbul-scrape.mjs on 2026-11-29. Regular cinema sessions are listed times; their price and seat availability are not verified. 49 records from other sources were carried over from the previous payload without re-checking. 5 source errors; affected records may be missing.",
+  "research_note": "Biletinial preferred venues swept by scripts/istanbul-scrape.mjs on 2026-11-30. Regular cinema sessions are listed times; their price and seat availability are not verified. 40 records from other sources were carried over from the previous payload without re-checking. 5 source errors; affected records may be missing.",
   "sources": [
     {
       "provider": "Biletinial",
       "kind": "venue",
       "venue": "Moda Sahnesi",
       "url": "https://biletinial.com/tr-tr/tiyatro/istanbul-anadolu?loc=15880",
-      "checkedAt": "2026-11-29"
+      "checkedAt": "2026-11-30"
     },
     {
       "provider": "Biletinial",
       "kind": "venue",
       "venue": "Bostancı Gösteri Merkezi",
       "url": "https://biletinial.com/tr-tr/tiyatro/istanbul-anadolu?loc=17011",
-      "checkedAt": "2026-11-29"
+      "checkedAt": "2026-11-30"
     },
     {
       "provider": "Biletinial",
       "kind": "venue",
       "venue": "Tiyatro Akla Kara",
       "url": "https://biletinial.com/tr-tr/tiyatro/istanbul-anadolu?loc=15863",
-      "checkedAt": "2026-11-29"
+      "checkedAt": "2026-11-30"
     },
     {
       "provider": "Biletinial",
       "kind": "venue",
       "venue": "Caddebostan Kültür Merkezi",
       "url": "https://biletinial.com/tr-tr/tiyatro/istanbul-anadolu?loc=15738",
-      "checkedAt": "2026-11-29"
+      "checkedAt": "2026-11-30"
     },
     {
       "provider": "Biletinial",
       "kind": "venue",
       "venue": "Özgürlük Parkı",
       "url": "https://biletinial.com/tr-tr/tiyatro/istanbul-anadolu?loc=15866",
-      "checkedAt": "2026-11-29"
+      "checkedAt": "2026-11-30"
     },
     {
       "provider": "Biletinial",
       "kind": "venue",
       "venue": "Kadıköy Eğitim Sahnesi",
       "url": "https://biletinial.com/tr-tr/tiyatro/istanbul-anadolu?loc=18051",
-      "checkedAt": "2026-11-29"
+      "checkedAt": "2026-11-30"
     },
     {
       "provider": "Biletinial",
       "kind": "venue",
       "venue": "Kadıköy Sineması",
       "url": "https://biletinial.com/tr-tr/mekan/kadikoy-sinemasi",
-      "checkedAt": "2026-11-29"
+      "checkedAt": "2026-11-30"
     },
     {
       "provider": "Biletinial",
       "kind": "venue",
       "venue": "Caddebostan CKM Sineması",
       "url": "https://biletinial.com/tr-tr/mekan/caddebostan-ckm-sinemasi",
-      "checkedAt": "2026-11-29"
+      "checkedAt": "2026-11-30"
     },
     {
       "provider": "Biletinial",
       "kind": "venue",
       "venue": "İstanbul Yelken Kulübü Açık Hava Sineması",
       "url": "https://biletinial.com/tr-tr/mekan/istanbul-yelken-kulubu-acik-hava-sinemasi",
-      "checkedAt": "2026-11-29"
+      "checkedAt": "2026-11-30"
     },
     {
       "provider": "Biletix",
