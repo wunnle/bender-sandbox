@@ -237,7 +237,7 @@ function Synopsis({ text }: { text: string }) {
   const [open, setOpen] = useState(false);
   return (
     <div className="mt-4">
-      <p className={`text-sm leading-relaxed text-neutral-300 ${open ? "" : "line-clamp-3"}`}>
+      <p className={`whitespace-pre-line text-sm leading-relaxed text-neutral-300 ${open ? "" : "line-clamp-3"}`}>
         {text}
       </p>
       {text.length > 180 && (

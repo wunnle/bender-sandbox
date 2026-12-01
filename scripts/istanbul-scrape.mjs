@@ -149,6 +149,65 @@ function pageImage(html) {
   return og ? og[1] : undefined;
 }
 
+// The production page's "Hakkında" card: a free-text blurb that usually ends
+// in "Role: Name" credit lines (bold or plain), plus a facts list (genre,
+// duration, age limit). Credits are split off the blurb so the detail page
+// shows them as director/cast rather than a wall of text.
+const CREDIT_ROLE =
+  /^(yaz|metin|çevir|uyarla|yönet|reji|oyuncu|oynayan|dramaturg|koreogra|müzik|beste|dekor|kostüm|ışık|afiş|yapım|yapımcı|yürütücü|asistan|sahne|ses|video|tasarım|grafik|fotoğraf|tanıtım|iletişim|teknik|danışman|hareket|kukla|animasyon|genel sanat|sanat yönet)/;
+const DIRECTOR_ROLE = /(^|[\s-])(yöneten|yönetmen|yönetmeni|reji|rejisör)$/;
+const CAST_ROLE = /(^|[\s-])(oyuncular|oyuncu|oynayan|oynayanlar)$/;
+
+function details(html) {
+  const out = {};
+  const about = html.match(/<div class="event-card-v2__about"[^>]*>([\s\S]*?)<\/div>/)?.[1];
+  if (about) {
+    const rows = about
+      .replace(/<br\s*\/?>[ \t]*\r?\n?/g, "\n")
+      .replace(/<\/p>\s*<p[^>]*>/g, "\n\n")
+      // "<strong>Role:</strong> Name" starts its own line; a bold heading is blurb.
+      .replace(/<strong>([^<]*?)\s*(?::\s*<\/strong>|<\/strong>\s*:)/g, "\n$1:")
+      .split("\n")
+      .map(clean);
+    const credit = (line) => {
+      const m = line.match(/^([^:]{2,40}?)\s*:\s*(.*)$/);
+      return m && CREDIT_ROLE.test(lower(m[1])) ? { role: lower(m[1]), value: m[2] } : null;
+    };
+    const first = rows.findIndex((l) => credit(l));
+    const blurb = first < 0 ? rows : rows.slice(0, first);
+    const description = blurb
+      .join("\n")
+      .split(/\n\s*\n/)
+      .map((p) => p.split("\n").filter(Boolean).join(" "))
+      .filter(Boolean)
+      .join("\n\n");
+    if (description) out.description = description;
+    // A credit's names sit on its line or the lines after, up to the next label or blank line.
+    const credits = [];
+    for (const line of first < 0 ? [] : rows.slice(first)) {
+      const c = credit(line);
+      if (c) credits.push({ role: c.role, names: c.value ? [c.value] : [] });
+      else if (!line) credits.push({ role: "", names: [] });
+      else if (credits.length && !/:/.test(line)) credits.at(-1).names.push(line);
+    }
+    for (const { role, names } of credits) {
+      const list = names.flatMap((n) => n.split(/\s*,\s*/)).map((n) => n.replace(/\.$/, "")).filter(Boolean);
+      if (!list.length) continue;
+      if (DIRECTOR_ROLE.test(role) && !out.director) out.director = list.join(", ");
+      if (CAST_ROLE.test(role)) out.cast = [...(out.cast || []), ...list];
+    }
+  }
+  const fact = (label) =>
+    clean(html.match(new RegExp(`<dt>${label}</dt>\\s*<dd>([\\s\\S]*?)</dd>`))?.[1]) || undefined;
+  const genre = fact("Etkinlik Türü") || fact("Türü");
+  const minutes = fact("Süre")?.match(/(\d+)\s*dakika/)?.[1];
+  const age = fact("Yaş Sınırı");
+  if (genre) out.genre = genre;
+  if (minutes) out.duration = `PT${minutes}M`;
+  if (age) out.ageLimit = age;
+  return out;
+}
+
 // Production and event pages list every session as <div class="row …" id="seans-N" …>.
 // Newer rows carry the full date in data-start; the visible text only has the
 // weekday, so the "10 Kasım Salı" parse is the fallback for older markup.
@@ -199,6 +258,7 @@ async function theatreVenue(v) {
     try {
       const html = await get(url);
       const image = item.imageUrl ? `https://b6s54eznn8xq.merlincdn.net${item.imageUrl}` : pageImage(html);
+      const info = details(html);
       for (const row of sessionRows(html)) {
         if (row.day && row.time) rowsParsed++;
         if (!row.day || !inWindow(row.day) || !lower(row.venue).startsWith(v.match)) continue;
@@ -219,6 +279,7 @@ async function theatreVenue(v) {
           availability: "available",
           source: url,
           owned: false,
+          ...info,
           ...(image ? { image } : {}),
         });
       }
@@ -347,6 +408,7 @@ async function mixedVenue(v) {
       const page = await get(href);
       const title = clean(page.match(/<h1[^>]*>([\s\S]*?)<\/h1>/)?.[1]) || href.split("/").pop();
       const image = pageImage(page);
+      const info = details(page);
       const kind = section === "tiyatro" && /stand ?up/i.test(title + " " + href) ? "stand-up" : MIXED_KINDS[section];
       for (const row of sessionRows(page)) {
         if (row.day && row.time) rowsParsed++;
@@ -369,6 +431,7 @@ async function mixedVenue(v) {
           availability: "available",
           source: url,
           owned: false,
+          ...info,
           ...(image ? { image } : {}),
         });
       }
@@ -441,7 +504,9 @@ for (const e of scraped) {
   const extra = enrichment.get(baseKey(e.url));
   if (!extra) continue;
   if (extra.title) e.sourceTitle = e.title;
-  Object.assign(e, extra);
+  // Fresh source details win; carried enrichment fills only what the page lacks
+  // (IMDb fields, agent notes), so a changed blurb or cast does not go stale.
+  for (const [k, v] of Object.entries(extra)) if (k === "title" || e[k] === undefined) e[k] = v;
 }
 
 // A venue whose sweep broke keeps its previous records rather than vanishing.
