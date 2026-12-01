@@ -29,6 +29,14 @@ const THEATRE_VENUES = [
   { name: "Caddebostan Kültür Merkezi", loc: 15738, match: "caddebostan kültür merkezi" },
   { name: "Özgürlük Parkı", loc: 15866, match: "özgürlük parkı" },
   { name: "Kadıköy Eğitim Sahnesi", loc: 18051, match: "kadıköy eğitim sahnesi" },
+  { name: "Kozzy Kozyatağı Kültür Merkezi", loc: 15767, match: "kozzy" },
+  { name: "Kadıköy Barış Manço Kültür Merkezi", loc: 15834, match: "kadıköy barış manço" },
+  { name: "Alan Kadıköy", loc: 16823, match: "alan kadıköy" },
+  { name: "Corner Kadıköy", loc: 35155, match: "corner kadıköy" },
+  { name: "Süreyya Operası", loc: 11406, match: "kadıköy belediyesi süreyya operası" },
+  { name: "Altı Üstü Kabare", loc: 11390, match: "altı üstü kabare" },
+  { name: "Kadıköy Entropi Sahne", loc: 21568, match: "kadıköy entropi sahne" },
+  { name: "Ka Sahne Kadıköy", loc: 29286, match: "ka sahne kadıköy" },
 ];
 
 const CINEMAS = [
@@ -50,7 +58,7 @@ const MIXED_VENUES = [
 ];
 const MIXED_KINDS = { tiyatro: "theatre", muzik: "concert", etkinlik: "event" };
 
-const AREAS ={ "bostancı gösteri merkezi": "Bostancı/Kadıköy" };
+const AREAS = { "bostancı gösteri merkezi": "Bostancı/Kadıköy", kozzy: "Kozyatağı/Kadıköy" };
 
 // Sinan has turned these down; payload preferences can add more.
 const REJECTED = [
