@@ -466,6 +466,8 @@ function Hero({
   );
 }
 
+const CAST_SHOWN = 12;
+
 /** Synopsis and credits. */
 function About({ e }: { e: Ev }) {
   const cast = (e.cast ?? []).map((c) => c.replace(/\s+/g, " ").trim()).filter(Boolean);
@@ -487,11 +489,31 @@ function About({ e }: { e: Ev }) {
             <>
               <dt className="text-xs uppercase tracking-wider text-neutral-500 sm:pt-1.5">Cast</dt>
               <dd className="-mt-2 flex flex-wrap gap-1.5 sm:mt-0">
-                {cast.slice(0, 8).map((c) => (
-                  <span key={c} className="rounded-full bg-white/[0.06] px-2.5 py-1 text-neutral-300">
-                    {c}
+                {cast.slice(0, CAST_SHOWN).map((c) => {
+                  const photo = e.castPhotos?.[c];
+                  return (
+                    <span
+                      key={c}
+                      className={`flex items-center gap-2 rounded-full bg-white/[0.06] py-1 pr-2.5 text-neutral-300 ${photo ? "pl-1" : "pl-2.5"}`}
+                    >
+                      {photo && (
+                        // eslint-disable-next-line @next/next/no-img-element
+                        <img
+                          src={photo}
+                          alt=""
+                          loading="lazy"
+                          className="h-6 w-6 shrink-0 rounded-full object-cover"
+                        />
+                      )}
+                      {c}
+                    </span>
+                  );
+                })}
+                {cast.length > CAST_SHOWN && (
+                  <span className="rounded-full px-2.5 py-1 text-neutral-500">
+                    +{cast.length - CAST_SHOWN} more
                   </span>
-                ))}
+                )}
               </dd>
             </>
           )}

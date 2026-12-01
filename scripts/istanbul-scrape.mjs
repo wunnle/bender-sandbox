@@ -75,6 +75,10 @@ const ENRICHMENT = [
   "imdbTitle", "imdbYear", "imdbType", "ageLimit",
 ];
 
+// Comedy nights rarely say "stand-up" in the title ("Kadıköy Komedi Gecesi",
+// "Açık Mikrofon"); the page genre usually does.
+const isStandUp = (text) => /stand[ -]?up|komedi gecesi|açık mikrofon|open mic|comedy/i.test(text);
+
 const MONTHS = ["ocak", "şubat", "mart", "nisan", "mayıs", "haziran", "temmuz", "ağustos", "eylül", "ekim", "kasım", "aralık"];
 
 const args = process.argv.slice(2);
@@ -207,6 +211,24 @@ function details(html) {
       if (CAST_ROLE.test(role)) out.cast = [...(out.cast || []), ...list];
     }
   }
+  // The "Kadro" section is structured (actors with photos, crew with roles),
+  // so when present it beats whatever the blurb's credit lines gave.
+  const kadro = (group) => {
+    const section = html.match(new RegExp(`data-cast-group="${group}"[\\s\\S]*?(?=data-cast-group=|</section>\\s*</div>)`))?.[0];
+    return [...(section || "").matchAll(/<a class="cast-v2__person"[\s\S]*?<\/a>/g)].map(([a]) => ({
+      name: clean(a.match(/<strong>([\s\S]*?)<\/strong>/)?.[1]),
+      role: clean(a.match(/<small>([\s\S]*?)<\/small>/)?.[1]),
+      image: a.match(/<img[^>]*src="([^"]+)"/)?.[1],
+    })).filter((p) => p.name);
+  };
+  const actors = kadro("actor");
+  if (actors.length) {
+    out.cast = actors.map((p) => p.name);
+    const photos = Object.fromEntries(actors.filter((p) => p.image).map((p) => [p.name, p.image]));
+    if (Object.keys(photos).length) out.castPhotos = photos;
+  }
+  const directors = kadro("crew").filter((p) => DIRECTOR_ROLE.test(lower(p.role)));
+  if (directors.length) out.director = directors.map((p) => p.name).join(", ");
   const fact = (label) =>
     clean(html.match(new RegExp(`<dt>${label}</dt>\\s*<dd>([\\s\\S]*?)</dd>`))?.[1]) || undefined;
   const genre = fact("Etkinlik Türü") || fact("Türü");
@@ -280,7 +302,7 @@ async function theatreVenue(v) {
         events.push({
           title: clean(item.name),
           days: [row.day],
-          kind: /stand ?up/i.test(item.name + " " + item.seoUrl) ? "stand-up" : "theatre",
+          kind: isStandUp(`${item.name} ${item.seoUrl} ${info.genre || ""}`) ? "stand-up" : "theatre",
           time: row.time,
           venue: row.venue,
           area: AREAS[v.match] || "Kadıköy",
@@ -419,7 +441,7 @@ async function mixedVenue(v) {
       const title = clean(page.match(/<h1[^>]*>([\s\S]*?)<\/h1>/)?.[1]) || href.split("/").pop();
       const image = pageImage(page);
       const info = details(page);
-      const kind = section === "tiyatro" && /stand ?up/i.test(title + " " + href) ? "stand-up" : MIXED_KINDS[section];
+      const kind = section === "tiyatro" && isStandUp(`${title} ${href} ${info.genre || ""}`) ? "stand-up" : MIXED_KINDS[section];
       for (const row of sessionRows(page)) {
         if (row.day && row.time) rowsParsed++;
         if (!row.day || !inWindow(row.day)) continue;

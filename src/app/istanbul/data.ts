@@ -7,7 +7,7 @@ import payload from "../../../event-data.json";
  * the page follows.
  */
 
-export type Category = "stage" | "music" | "screen" | "other";
+export type Category = "stage" | "comedy" | "music" | "screen" | "other";
 
 export type Ev = {
   days: string[];
@@ -26,6 +26,8 @@ export type Ev = {
   genre?: string;
   director?: string;
   cast?: string[];
+  /** Actor name → headshot URL, from the seller's cast list. */
+  castPhotos?: Record<string, string>;
   rating?: string;
   reviewCount?: number;
   trailer?: string;
@@ -77,8 +79,9 @@ const data = payload as Payload;
 /** Kinds the payload is known to emit, mapped onto the four filter buckets. */
 const KIND_CATEGORY: Record<string, Category> = {
   theatre: "stage",
-  "stand-up": "stage",
-  standup: "stage",
+  "stand-up": "comedy",
+  standup: "comedy",
+  comedy: "comedy",
   musical: "stage",
   opera: "stage",
   dance: "stage",
@@ -110,6 +113,14 @@ export const CATEGORY_META: Record<
     chip: "bg-amber-400/10 text-amber-200 ring-amber-400/30",
     ring: "ring-amber-400/40",
     card: "border-amber-400/15 bg-amber-400/[0.06] hover:border-amber-400/25 hover:bg-amber-400/[0.02]",
+  },
+  comedy: {
+    label: "Stand-up",
+    dot: "bg-rose-400",
+    text: "text-rose-400",
+    chip: "bg-rose-400/10 text-rose-200 ring-rose-400/30",
+    ring: "ring-rose-400/40",
+    card: "border-rose-400/15 bg-rose-400/[0.06] hover:border-rose-400/25 hover:bg-rose-400/[0.02]",
   },
   music: {
     label: "Music & festivals",

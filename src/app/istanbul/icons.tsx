@@ -11,13 +11,23 @@ const base = {
   strokeLinejoin: "round" as const,
 };
 
-/** Theatre mask — theatre, stand-up, musicals */
+/** Theatre mask — theatre, musicals, opera, dance */
 function Stage({ className }: Props) {
   return (
     <svg {...base} className={className} aria-hidden>
       <path d="M4 4h16v7a8 8 0 0 1-16 0V4Z" />
       <path d="M9 9h.01M15 9h.01" />
       <path d="M9.5 13.5a3.5 3.5 0 0 0 5 0" />
+    </svg>
+  );
+}
+
+/** Microphone — stand-up and comedy nights */
+function Comedy({ className }: Props) {
+  return (
+    <svg {...base} className={className} aria-hidden>
+      <rect x="9" y="2" width="6" height="12" rx="3" />
+      <path d="M5 11a7 7 0 0 0 14 0M12 18v4M8 22h8" />
     </svg>
   );
 }
@@ -55,6 +65,7 @@ function Other({ className }: Props) {
 
 export const CATEGORY_ICON: Record<Category, (p: Props) => React.ReactElement> = {
   stage: Stage,
+  comedy: Comedy,
   music: Music,
   screen: Screen,
   other: Other,
