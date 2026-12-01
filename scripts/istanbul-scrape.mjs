@@ -37,6 +37,8 @@ const THEATRE_VENUES = [
   { name: "Altı Üstü Kabare", loc: 11390, match: "altı üstü kabare" },
   { name: "Kadıköy Entropi Sahne", loc: 21568, match: "kadıköy entropi sahne" },
   { name: "Ka Sahne Kadıköy", loc: 29286, match: "ka sahne kadıköy" },
+  { name: "Babil Sahne", loc: 26614, match: "babil sahne" },
+  { name: "Fil Sahne", loc: 40721, match: "fil sahne" },
 ];
 
 const CINEMAS = [
