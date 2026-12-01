@@ -4,7 +4,7 @@
   "lastUpdated": "2026-12-01",
   "range": {
     "start": "2026-12-01",
-    "end": "2026-12-30"
+    "end": "2027-01-29"
   },
   "preferences": {
     "owned_events_visible": true,
@@ -4692,10 +4692,1050 @@
       "source": "https://biletinial.com/tr-tr/tiyatro/findikkiranin-sihirli-dunyasi",
       "owned": false,
       "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/findikkiranin-sihirli-dunyasi-202591913576b772298e7edf4c25a2ad4c83e9232501.jpg"
+    },
+    {
+      "title": "Zifarya'nın Gecesi",
+      "days": [
+        "2027-01-02"
+      ],
+      "kind": "theatre",
+      "time": "18:00",
+      "venue": "Moda Sahnesi",
+      "area": "Kadıköy",
+      "price": "831 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/zifirya/18857952",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/zifirya",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/zifarya-20269281345369d2e823f24f243968379a0079d8d0ebc.jpg"
+    },
+    {
+      "title": "DOSYA NO: KRGZ-2026/27-T1R4N",
+      "days": [
+        "2027-01-03"
+      ],
+      "kind": "theatre",
+      "time": "16:00",
+      "venue": "Moda Sahnesi",
+      "area": "Kadıköy",
+      "price": "609 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/dosya-no-krgz-2026-27-t1r4n/18836502",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/dosya-no-krgz-2026-27-t1r4n",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/dosya-no-krgz-202627-t1r4n-20261011153491b5bb66fefc24f2ea9a5a4219f15d9c9.jpg"
+    },
+    {
+      "title": "Bazı Kötü Alışkanlıkların Politik Tarihi",
+      "days": [
+        "2027-01-03"
+      ],
+      "kind": "theatre",
+      "time": "20:00",
+      "venue": "Moda Sahnesi Büyük Salon",
+      "area": "Kadıköy",
+      "price": "887 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/bazi-kotu-aliskanliklarin-politik-tarihi/18836995",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/bazi-kotu-aliskanliklarin-politik-tarihi",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/bazi-kotu-aliskanliklarin-politik-tarihi-202635133632b884a8da80ef466ab44ccabe5232a5fd.jpg"
+    },
+    {
+      "title": "Dansöz",
+      "days": [
+        "2027-01-04"
+      ],
+      "kind": "theatre",
+      "time": "20:30",
+      "venue": "Moda Sahnesi Büyük Salon",
+      "area": "Kadıköy",
+      "price": "776 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/dansoz-fd/18857975",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/dansoz-fd",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/dansozfade-2026115144027e4f2751c94dc4ca1a9b5c486c2d72af1.jpg"
+    },
+    {
+      "title": "Çok Küçük Bir İhtimalin Hikayesi",
+      "days": [
+        "2027-01-05"
+      ],
+      "kind": "theatre",
+      "time": "20:30",
+      "venue": "Moda Sahnesi Büyük Sahne",
+      "area": "Kadıköy",
+      "price": "1,09 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/cok-kucuk-bir-ihtimalin-hikayesi/18800589",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/cok-kucuk-bir-ihtimalin-hikayesi",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/cok-kucuk-bir-ihtimalin-hikayesi-20261111201138e9b4ef389ce249d88079fe6325f138d5.jpg"
+    },
+    {
+      "title": "Elizabeth Costello",
+      "days": [
+        "2027-01-06"
+      ],
+      "kind": "theatre",
+      "time": "20:30",
+      "venue": "Paribu Art Ana Sahne",
+      "area": "Hasanpaşa/Kadıköy",
+      "price": "850 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/elizabeth-costello/18894871",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/elizabeth-costello",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/elizabeth-costello-2026107920205ce8b24440c54038835272f9ead58153.png"
+    },
+    {
+      "title": "Vakit Tamam Abbas",
+      "days": [
+        "2027-01-07"
+      ],
+      "kind": "theatre",
+      "time": "18:30",
+      "venue": "Moda Sahnesi",
+      "area": "Kadıköy",
+      "price": "831 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/vakit-tamam-abbas/18982714",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/vakit-tamam-abbas",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/vakit-tamam-abbas-20251211422986ab374b30e146d48230d6efd8766aa9.png"
+    },
+    {
+      "title": "Bir Delinin Hatıra Defteri",
+      "days": [
+        "2027-01-07"
+      ],
+      "kind": "theatre",
+      "time": "20:30",
+      "venue": "Caddebostan Kültür Merkezi A Salonu",
+      "area": "Kadıköy",
+      "price": "600 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/bir-delinin-hatira-defteri-daire/18836701",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/bir-delinin-hatira-defteri-daire",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/bir-delinin-hatira-defteri-tiyatro-dairesi-20261062029599db703e74f954eb2b94dfd89bac81ccd.jpg"
+    },
+    {
+      "title": "Doğu Ekspresinde Cinayet",
+      "days": [
+        "2027-01-07"
+      ],
+      "kind": "theatre",
+      "time": "20:30",
+      "venue": "Tiyatro Akla Kara Kadıköy Sahnesi",
+      "area": "Kadıköy",
+      "price": "1.315 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/dogu-ekspresinde-cinayet-/18982871",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/dogu-ekspresinde-cinayet-",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/dogu-ekspresinde-cinayet-2026828173908ecb8a69230248f5a162a9303eaa8c14.jpg"
+    },
+    {
+      "title": "Özel Hayatlar",
+      "days": [
+        "2027-01-07"
+      ],
+      "kind": "theatre",
+      "time": "20:30",
+      "venue": "Kadıköy Eğitim Sahnesi",
+      "area": "Kadıköy",
+      "price": "1.500 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/ozel-hayatlar/18772114",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/ozel-hayatlar",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ozel-hayatlar-2026113011235692efaab4014849fca9ef0c40108f4b7b.jpg"
+    },
+    {
+      "title": "Doğu Ekspresinde Cinayet",
+      "days": [
+        "2027-01-08"
+      ],
+      "kind": "theatre",
+      "time": "20:30",
+      "venue": "Tiyatro Akla Kara Kadıköy Sahnesi",
+      "area": "Kadıköy",
+      "price": "1.315 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/dogu-ekspresinde-cinayet-/18982872",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/dogu-ekspresinde-cinayet-",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/dogu-ekspresinde-cinayet-2026828173908ecb8a69230248f5a162a9303eaa8c14.jpg"
+    },
+    {
+      "title": "Özgür Turhan - Yepyenisi",
+      "days": [
+        "2027-01-08"
+      ],
+      "kind": "theatre",
+      "time": "20:30",
+      "venue": "Kadıköy Eğitim Sahnesi",
+      "area": "Kadıköy",
+      "price": "1.120 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/ozgur-turhan-yepyenisi/18946513",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/ozgur-turhan-yepyenisi",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ozgur-turhan-yepyenisi-2026130175056babb6b85a98147238ce997fcc8092e0f.jpg"
+    },
+    {
+      "title": "Soytarılar",
+      "days": [
+        "2027-01-08"
+      ],
+      "kind": "theatre",
+      "time": "20:30",
+      "venue": "Caddebostan Kültür Merkezi Büyük Salon",
+      "area": "Kadıköy",
+      "price": "1.394 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/soytarilar-tiyatro-oyunu/18929309",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/soytarilar-tiyatro-oyunu",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/soytarilar-tiyatro-oyunu-20266162022662bb99a45fc14c8a8ed3063f63cb5fb8.jpg"
+    },
+    {
+      "title": "Son Feci Bisiklet",
+      "days": [
+        "2027-01-08"
+      ],
+      "kind": "concert",
+      "time": "21:00",
+      "venue": "Paribu ART Ana Sahne - Ayakta",
+      "area": "Hasanpaşa/Kadıköy",
+      "price": "1.000 ₺",
+      "url": "https://biletinial.com/tr-tr/muzik/son-feci-bisiklet/18929260",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/muzik/son-feci-bisiklet",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/son-feci-bisiklet-20261118213735e001036140ef4b3a9551a0c1422c3607.png"
+    },
+    {
+      "title": "Kamishibai : Midas ve Eşek Kulakları",
+      "days": [
+        "2027-01-09"
+      ],
+      "kind": "theatre",
+      "time": "13:00",
+      "venue": "Caddebostan Kültür Merkezi A Salonu",
+      "area": "Kadıköy",
+      "price": "560 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/yeni-nesil-kamishibai-midas-ve-esek-kulaklari/18695633",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/yeni-nesil-kamishibai-midas-ve-esek-kulaklari",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/kamishibai-midas-ve-esek-kulaklari-202610615507e985877976ac439a8366dd5653e2ea2a.jpg"
+    },
+    {
+      "title": "Kamishibai : Midas ve Eşek Kulakları",
+      "days": [
+        "2027-01-09"
+      ],
+      "kind": "theatre",
+      "time": "15:00",
+      "venue": "Caddebostan Kültür Merkezi A Salonu",
+      "area": "Kadıköy",
+      "price": "560 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/yeni-nesil-kamishibai-midas-ve-esek-kulaklari/18695644",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/yeni-nesil-kamishibai-midas-ve-esek-kulaklari",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/kamishibai-midas-ve-esek-kulaklari-202610615507e985877976ac439a8366dd5653e2ea2a.jpg"
+    },
+    {
+      "title": "Şey(H) Ben Artık Komik Değilim",
+      "days": [
+        "2027-01-09"
+      ],
+      "kind": "theatre",
+      "time": "18:00",
+      "venue": "Moda Sahnesi",
+      "area": "Kadıköy",
+      "price": "720 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/seyh-ben-artik-komik-degilim/18912057",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/seyh-ben-artik-komik-degilim",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/seyh-ben-artik-komik-degilim-20261113201629c8900d4fa5204f4cac533184e5af5c48.jpg"
+    },
+    {
+      "title": "Geceyarısı Hayaleti",
+      "days": [
+        "2027-01-09"
+      ],
+      "kind": "theatre",
+      "time": "20:30",
+      "venue": "Tiyatro Akla Kara Kadıköy Sahnesi",
+      "area": "Kadıköy",
+      "price": "1.096 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/geceyarisi-hayaleti/18982867",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/geceyarisi-hayaleti",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/geceyarisi-hayaleti-20261027225546c292a119b48485d8f6084ff47e622c3.jpg"
+    },
+    {
+      "title": "Elma Labrador Çimen",
+      "days": [
+        "2027-01-10"
+      ],
+      "kind": "theatre",
+      "time": "16:00",
+      "venue": "Moda Sahnesi Büyük Salon",
+      "area": "Kadıköy",
+      "price": "997 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/elma-labrador-cimen/18798154",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/elma-labrador-cimen",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/elma-labrador-cimen-202610131540375e6a9caf053646ab93a13d9e039767bc.jpg"
+    },
+    {
+      "title": "Pişman Olmazsın.com",
+      "days": [
+        "2027-01-10"
+      ],
+      "kind": "theatre",
+      "time": "17:00",
+      "venue": "Tiyatro Akla Kara Kadıköy Sahnesi",
+      "area": "Kadıköy",
+      "price": "1.096 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/pisman-olmazsincom/18982774",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/pisman-olmazsincom",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/pisman-olmazsincom-20261129111739b93d1e6c9e2d4addaf72d175e3a57465.jpeg"
+    },
+    {
+      "title": "Elma Labrador Çimen",
+      "days": [
+        "2027-01-10"
+      ],
+      "kind": "theatre",
+      "time": "19:00",
+      "venue": "Moda Sahnesi Büyük Salon",
+      "area": "Kadıköy",
+      "price": "997 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/elma-labrador-cimen/18798155",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/elma-labrador-cimen",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/elma-labrador-cimen-202610131540375e6a9caf053646ab93a13d9e039767bc.jpg"
+    },
+    {
+      "title": "İki Bekar",
+      "days": [
+        "2027-01-10"
+      ],
+      "kind": "theatre",
+      "time": "20:00",
+      "venue": "Kadıköy Eğitim Sahnesi",
+      "area": "Kadıköy",
+      "price": "2.250 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/iki-bekar-es/18944525",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/iki-bekar-es",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/iki-bekar-20269111363499beb26242864766aea87e938e6bc9e7.jpg"
+    },
+    {
+      "title": "Kirli Sepeti",
+      "days": [
+        "2027-01-10"
+      ],
+      "kind": "theatre",
+      "time": "20:00",
+      "venue": "Caddebostan Kültür Merkezi (Büyük Salon)",
+      "area": "Kadıköy",
+      "price": "990 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/kirli-sepeti/18938486",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/kirli-sepeti",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/kirli-sepeti-2025101415171a96fe4c71ff34696aa6571b71897a834.jpg"
+    },
+    {
+      "title": "Cem Eroğlu ile Bişi Dicem",
+      "days": [
+        "2027-01-11"
+      ],
+      "kind": "theatre",
+      "time": "20:30",
+      "venue": "Caddebostan Kültür Merkezi A Salonu",
+      "area": "Kadıköy",
+      "price": "784 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/cem-eroglu-bisi-dicem/18964116",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/cem-eroglu-bisi-dicem",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/cem-eroglu-ile-bisi-dicem-20261111531568616f05acad1459abcb66fe52d54017c.jpg"
+    },
+    {
+      "title": "Kadın Kafası",
+      "days": [
+        "2027-01-11"
+      ],
+      "kind": "theatre",
+      "time": "20:30",
+      "venue": "Kadıköy Eğitim Sahnesi",
+      "area": "Kadıköy",
+      "price": "987 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/kadin-kafasi-epizot/18911758",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/kadin-kafasi-epizot",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/kadin-kafasi-epizot-202410221553768c4fb9dbefb4be99fd9c80bdc09d03b.jpg"
+    },
+    {
+      "title": "Oradan Bakınca Mutluyuz",
+      "days": [
+        "2027-01-12"
+      ],
+      "kind": "theatre",
+      "time": "20:30",
+      "venue": "Kadıköy Eğitim Sahnesi",
+      "area": "Kadıköy",
+      "price": "1.080 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/oradan-bakinca-mutluyuz/18981374",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/oradan-bakinca-mutluyuz",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/oradan-bakinca-mutluyuz-20261123202116aef6c49ee91e4b8cb797be9c93d51568.jpg"
+    },
+    {
+      "title": "Babamı Kim Öldürdü",
+      "days": [
+        "2027-01-13"
+      ],
+      "kind": "theatre",
+      "time": "20:30",
+      "venue": "Moda Sahnesi Büyük Salon",
+      "area": "Kadıköy",
+      "price": "720 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/babami-kim-oldurdu-tyndn/18964090",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/babami-kim-oldurdu-tyndn",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/babami-kim-oldurdu-2023218162015.jpeg"
+    },
+    {
+      "title": "Jurnal",
+      "days": [
+        "2027-01-13"
+      ],
+      "kind": "theatre",
+      "time": "20:30",
+      "venue": "Kadıköy Eğitim Sahnesi",
+      "area": "Kadıköy",
+      "price": "980 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/jurnal/18968389",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/jurnal",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/jurnal-202611615945e65594c83a0f4d5b93a8fc8a89e30cb0.jpg"
+    },
+    {
+      "title": "Ruh Salatası",
+      "days": [
+        "2027-01-13"
+      ],
+      "kind": "theatre",
+      "time": "20:30",
+      "venue": "Caddebostan Kültür Merkezi Büyük Salon",
+      "area": "Kadıköy",
+      "price": "1.370 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/ruh-salatasi/18937470",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/ruh-salatasi",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ruh-salatasi-202682711429e09fb8f894e4044b83cdabda8864ff3.jpg"
+    },
+    {
+      "title": "Babamı Kim Öldürdü",
+      "days": [
+        "2027-01-14"
+      ],
+      "kind": "theatre",
+      "time": "20:30",
+      "venue": "Moda Sahnesi Büyük Salon",
+      "area": "Kadıköy",
+      "price": "720 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/babami-kim-oldurdu-tyndn/18964091",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/babami-kim-oldurdu-tyndn",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/babami-kim-oldurdu-2023218162015.jpeg"
+    },
+    {
+      "title": "Pişman Olmazsın.com",
+      "days": [
+        "2027-01-14"
+      ],
+      "kind": "theatre",
+      "time": "20:30",
+      "venue": "Tiyatro Akla Kara Kadıköy Sahnesi",
+      "area": "Kadıköy",
+      "price": "1.096 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/pisman-olmazsincom/18982775",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/pisman-olmazsincom",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/pisman-olmazsincom-20261129111739b93d1e6c9e2d4addaf72d175e3a57465.jpeg"
+    },
+    {
+      "title": "Maya Perest",
+      "days": [
+        "2027-01-14"
+      ],
+      "kind": "concert",
+      "time": "21:30",
+      "venue": "Paribu Art Yan Sahne",
+      "area": "Hasanpaşa/Kadıköy",
+      "price": "1.500 ₺",
+      "url": "https://biletinial.com/tr-tr/muzik/maya-perest/18981854",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/muzik/maya-perest",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/maya-perest-2026112813469799e8b09cbcf40f2aa2c94321038b1ea.png"
+    },
+    {
+      "title": "7 Kocalı Hürmüz Müzikali",
+      "days": [
+        "2027-01-15"
+      ],
+      "kind": "theatre",
+      "time": "20:30",
+      "venue": "Bostancı Gösteri Merkezi",
+      "area": "Bostancı/Kadıköy",
+      "price": "1.350 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/7-kocali-hurmuz-muzikali/18968004",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/7-kocali-hurmuz-muzikali",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/7-kocali-hurmuz-muzikali-20261111203137c135576d25545e39f635901faa1f3ad.jpg"
+    },
+    {
+      "title": "Geceyarısı Hayaleti",
+      "days": [
+        "2027-01-15"
+      ],
+      "kind": "theatre",
+      "time": "20:30",
+      "venue": "Tiyatro Akla Kara Kadıköy Sahnesi",
+      "area": "Kadıköy",
+      "price": "1.096 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/geceyarisi-hayaleti/18982868",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/geceyarisi-hayaleti",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/geceyarisi-hayaleti-20261027225546c292a119b48485d8f6084ff47e622c3.jpg"
+    },
+    {
+      "title": "Konken Partisi",
+      "days": [
+        "2027-01-15"
+      ],
+      "kind": "theatre",
+      "time": "20:30",
+      "venue": "Kadıköy Eğitim Sahnesi",
+      "area": "Kadıköy",
+      "price": "1.500 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/konken-partisi/18899683",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/konken-partisi",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/konken-partisi-20251223174318630f035dbd444a9eac72dcee7a3a5fbb.jpg"
+    },
+    {
+      "title": "Çok Güzel Hareketler 2",
+      "days": [
+        "2027-01-16"
+      ],
+      "kind": "theatre",
+      "time": "15:30",
+      "venue": "Caddebostan Kültür Merkezi",
+      "area": "Kadıköy",
+      "price": "1.900 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/cok-guzel-hareketler/18919565",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/cok-guzel-hareketler",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/cok-guzel-hareketler-2-202610212015127879238657734b618ca4572b6e0720d2.jpg"
+    },
+    {
+      "title": "Çok Güzel Hareketler 2",
+      "days": [
+        "2027-01-16"
+      ],
+      "kind": "theatre",
+      "time": "20:00",
+      "venue": "Caddebostan Kültür Merkezi",
+      "area": "Kadıköy",
+      "price": "1.900 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/cok-guzel-hareketler/18919623",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/cok-guzel-hareketler",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/cok-guzel-hareketler-2-202610212015127879238657734b618ca4572b6e0720d2.jpg"
+    },
+    {
+      "title": "Dönüşüm - Franz Kafka",
+      "days": [
+        "2027-01-16"
+      ],
+      "kind": "theatre",
+      "time": "20:00",
+      "venue": "Kadıköy Eğitim Sahnesi",
+      "area": "Kadıköy",
+      "price": "965 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/donusum-franz-kafka-tiyatro-/18698768",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/donusum-franz-kafka-tiyatro-",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/donusum-franz-kafka-tiyatro-20269102049338b42c93443c44e9da3bb65732fb3037b.jpg"
+    },
+    {
+      "title": "Doğu Ekspresinde Cinayet",
+      "days": [
+        "2027-01-16"
+      ],
+      "kind": "theatre",
+      "time": "20:30",
+      "venue": "Tiyatro Akla Kara Kadıköy Sahnesi",
+      "area": "Kadıköy",
+      "price": "1.315 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/dogu-ekspresinde-cinayet-/18982873",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/dogu-ekspresinde-cinayet-",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/dogu-ekspresinde-cinayet-2026828173908ecb8a69230248f5a162a9303eaa8c14.jpg"
+    },
+    {
+      "title": "Doğu Ekspresinde Cinayet",
+      "days": [
+        "2027-01-17"
+      ],
+      "kind": "theatre",
+      "time": "17:00",
+      "venue": "Tiyatro Akla Kara Kadıköy Sahnesi",
+      "area": "Kadıköy",
+      "price": "1.315 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/dogu-ekspresinde-cinayet-/18982874",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/dogu-ekspresinde-cinayet-",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/dogu-ekspresinde-cinayet-2026828173908ecb8a69230248f5a162a9303eaa8c14.jpg"
+    },
+    {
+      "title": "Ölü'n Bizi Ayırana Dek",
+      "days": [
+        "2027-01-17"
+      ],
+      "kind": "theatre",
+      "time": "20:00",
+      "venue": "Kadıköy Eğitim Sahnesi",
+      "area": "Kadıköy",
+      "price": "1.250 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/olun-bizi-ayirana-dek-grg/18856514",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/olun-bizi-ayirana-dek-grg",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/olun-bizi-ayirana-dek-20253261320302f83b74d32594bd6aa947428116ec0d0.jpg"
+    },
+    {
+      "title": "Alevli Günler",
+      "days": [
+        "2027-01-18"
+      ],
+      "kind": "theatre",
+      "time": "20:30",
+      "venue": "Caddebostan Kültür Merkezi Büyük Salon",
+      "area": "Kadıköy",
+      "price": "1.512 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/alevli-gunler-/18877387",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/alevli-gunler-",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/alevli-gunler-20231024172253b5710e217a344f09be2fc896584cea18.jpg"
+    },
+    {
+      "title": "Ersin Korkut - Ben mi Yapmışım?",
+      "days": [
+        "2027-01-18"
+      ],
+      "kind": "theatre",
+      "time": "20:30",
+      "venue": "Kadıköy Eğitim Sahnesi",
+      "area": "Kadıköy",
+      "price": "750 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/ben-mi-yapmisim/18922167",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/ben-mi-yapmisim",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ben-mi-yapmisim-20269241131262d300f571d554b8885b153340112a727.jpg"
+    },
+    {
+      "title": "Aşk Listesi",
+      "days": [
+        "2027-01-21"
+      ],
+      "kind": "theatre",
+      "time": "20:30",
+      "venue": "Kadıköy Eğitim Sahnesi",
+      "area": "Kadıköy",
+      "price": "1.148 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/ask-listesi-/18837181",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/ask-listesi-",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ask-listesi-2024101893724e240f091bcb44790b79f4c3dcdebe5e1.jpg"
+    },
+    {
+      "title": "Doğu Ekspresinde Cinayet",
+      "days": [
+        "2027-01-22"
+      ],
+      "kind": "theatre",
+      "time": "20:30",
+      "venue": "Tiyatro Akla Kara Kadıköy Sahnesi",
+      "area": "Kadıköy",
+      "price": "1.315 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/dogu-ekspresinde-cinayet-/18982875",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/dogu-ekspresinde-cinayet-",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/dogu-ekspresinde-cinayet-2026828173908ecb8a69230248f5a162a9303eaa8c14.jpg"
+    },
+    {
+      "title": "Hadi Öldürsene Canikom",
+      "days": [
+        "2027-01-22"
+      ],
+      "kind": "theatre",
+      "time": "20:30",
+      "venue": "Caddebostan Kültür Merkezi Büyük Salon",
+      "area": "Kadıköy",
+      "price": "1.120 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/hadi-oldursene-canikom-tiyatro-etkinligi/18878106",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/hadi-oldursene-canikom-tiyatro-etkinligi",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/hadi-oldursene-canikom-tiyatro-oyunu-2026316125547374f54101b3c4bad8ba9d90340df019c.jpg"
+    },
+    {
+      "title": "Susam Sokağı 'Kurabiye Operasyonu'",
+      "days": [
+        "2027-01-23"
+      ],
+      "kind": "theatre",
+      "time": "13:00",
+      "venue": "Kadıköy Eğitim Sahnesi",
+      "area": "Kadıköy",
+      "price": "887 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/susam-sokagi-kurabiye-operasyonu/18922159",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/susam-sokagi-kurabiye-operasyonu",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/susam-sokagi-kurabiye-operasyonu-202682811192702305dafc26b420b97e933b724132047.jpg"
+    },
+    {
+      "title": "Susam Sokağı 'Kurabiye Operasyonu'",
+      "days": [
+        "2027-01-23"
+      ],
+      "kind": "theatre",
+      "time": "15:00",
+      "venue": "Kadıköy Eğitim Sahnesi",
+      "area": "Kadıköy",
+      "price": "887 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/susam-sokagi-kurabiye-operasyonu/18922160",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/susam-sokagi-kurabiye-operasyonu",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/susam-sokagi-kurabiye-operasyonu-202682811192702305dafc26b420b97e933b724132047.jpg"
+    },
+    {
+      "title": "İçimizdeki Şeytan",
+      "days": [
+        "2027-01-23"
+      ],
+      "kind": "theatre",
+      "time": "20:00",
+      "venue": "Kadıköy Eğitim Sahnesi",
+      "area": "Kadıköy",
+      "price": "965 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/icimizdeki-seytan/18698773",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/icimizdeki-seytan",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/icimizdeki-seytan-20241120102417006a1be2c9ea4186ba31d4dbc34ddde6.jpeg"
+    },
+    {
+      "title": "Doğu Ekspresinde Cinayet",
+      "days": [
+        "2027-01-23"
+      ],
+      "kind": "theatre",
+      "time": "20:30",
+      "venue": "Tiyatro Akla Kara Kadıköy Sahnesi",
+      "area": "Kadıköy",
+      "price": "1.315 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/dogu-ekspresinde-cinayet-/18982876",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/dogu-ekspresinde-cinayet-",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/dogu-ekspresinde-cinayet-2026828173908ecb8a69230248f5a162a9303eaa8c14.jpg"
+    },
+    {
+      "title": "Can Bonomo",
+      "days": [
+        "2027-01-23"
+      ],
+      "kind": "concert",
+      "time": "21:00",
+      "venue": "Paribu ART Ana Sahne - Ayakta",
+      "area": "Hasanpaşa/Kadıköy",
+      "price": "1.000 ₺",
+      "url": "https://biletinial.com/tr-tr/muzik/can-bonomo-konseri/18946038",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/muzik/can-bonomo-konseri",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/can-bonomo-2026112017424634e5bc50672a41edac592b870cfb42d4.jpg"
+    },
+    {
+      "title": "Winnie The Pooh Müzikali",
+      "days": [
+        "2027-01-24"
+      ],
+      "kind": "theatre",
+      "time": "13:00",
+      "venue": "Kadıköy Eğitim Sahnesi",
+      "area": "Kadıköy",
+      "price": "887 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/winnie-the-pooh-muzikali/18922156",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/winnie-the-pooh-muzikali",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/winnie-the-pooh-muzikali-2026971376b168df28915449c3982292bac636eafa.jpeg"
+    },
+    {
+      "title": "Kayıp Aslan Kardeşler",
+      "days": [
+        "2027-01-24"
+      ],
+      "kind": "theatre",
+      "time": "14:00",
+      "venue": "Caddebostan Kültür Merkezi A Salonu",
+      "area": "Kadıköy",
+      "price": "462 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/kayip-aslan-kardesler/18985795",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/kayip-aslan-kardesler",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/kayip-aslan-kardesler-2026112617915439cddca4e784a05ad20f1ddc696bc52.jpg"
+    },
+    {
+      "title": "Winnie The Pooh Müzikali",
+      "days": [
+        "2027-01-24"
+      ],
+      "kind": "theatre",
+      "time": "15:00",
+      "venue": "Kadıköy Eğitim Sahnesi",
+      "area": "Kadıköy",
+      "price": "887 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/winnie-the-pooh-muzikali/18922157",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/winnie-the-pooh-muzikali",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/winnie-the-pooh-muzikali-2026971376b168df28915449c3982292bac636eafa.jpeg"
+    },
+    {
+      "title": "Kayıp Aslan Kardeşler",
+      "days": [
+        "2027-01-24"
+      ],
+      "kind": "theatre",
+      "time": "16:00",
+      "venue": "Caddebostan Kültür Merkezi A Salonu",
+      "area": "Kadıköy",
+      "price": "462 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/kayip-aslan-kardesler/18985796",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/kayip-aslan-kardesler",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/kayip-aslan-kardesler-2026112617915439cddca4e784a05ad20f1ddc696bc52.jpg"
+    },
+    {
+      "title": "Geceyarısı Hayaleti",
+      "days": [
+        "2027-01-24"
+      ],
+      "kind": "theatre",
+      "time": "17:00",
+      "venue": "Tiyatro Akla Kara Kadıköy Sahnesi",
+      "area": "Kadıköy",
+      "price": "1.096 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/geceyarisi-hayaleti/18982869",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/geceyarisi-hayaleti",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/geceyarisi-hayaleti-20261027225546c292a119b48485d8f6084ff47e622c3.jpg"
+    },
+    {
+      "title": "Küçük Prens ve Arkadaşları",
+      "days": [
+        "2027-01-26"
+      ],
+      "kind": "theatre",
+      "time": "13:00",
+      "venue": "Caddebostan Kültür Merkezi A Salonu",
+      "area": "Kadıköy",
+      "price": "448 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/kucuk-prens-arkadaslari/18963625",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/kucuk-prens-arkadaslari",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/kucuk-prens-ve-arkadaslari-deniz-2025820927302ac9994e568a4696a79215885b4b85fd.jpeg"
+    },
+    {
+      "title": "Küçük Prens ve Arkadaşları",
+      "days": [
+        "2027-01-26"
+      ],
+      "kind": "theatre",
+      "time": "15:00",
+      "venue": "Caddebostan Kültür Merkezi A Salonu",
+      "area": "Kadıköy",
+      "price": "448 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/kucuk-prens-arkadaslari/18963626",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/kucuk-prens-arkadaslari",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/kucuk-prens-ve-arkadaslari-deniz-2025820927302ac9994e568a4696a79215885b4b85fd.jpeg"
+    },
+    {
+      "title": "Ormanda Parti Var",
+      "days": [
+        "2027-01-27"
+      ],
+      "kind": "theatre",
+      "time": "13:00",
+      "venue": "Caddebostan Kültür Merkezi A Salonu",
+      "area": "Kadıköy",
+      "price": "448 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/ormanda-parti-var/18982721",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/ormanda-parti-var",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ormanda-parti-var-202610620145501fc70ae021b40adb44c5f7d2b14d42a.jpg"
+    },
+    {
+      "title": "Ormanda Parti Var",
+      "days": [
+        "2027-01-27"
+      ],
+      "kind": "theatre",
+      "time": "15:00",
+      "venue": "Caddebostan Kültür Merkezi A Salonu",
+      "area": "Kadıköy",
+      "price": "448 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/ormanda-parti-var/18982722",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/ormanda-parti-var",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ormanda-parti-var-202610620145501fc70ae021b40adb44c5f7d2b14d42a.jpg"
+    },
+    {
+      "title": "Charlie'nin Çikolata Fabrikasında",
+      "days": [
+        "2027-01-28"
+      ],
+      "kind": "theatre",
+      "time": "13:00",
+      "venue": "Bostancı Gösteri Merkezi",
+      "area": "Bostancı/Kadıköy",
+      "price": "500 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/charlienin-cikolata-fabrikasinda-tiyatro-oyunu/18780555",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/charlienin-cikolata-fabrikasinda-tiyatro-oyunu",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/charlienin-cikolata-fabrikasinda-basamak-20261015101612bee1ce8ecd7c4504acee302488380d4c.jpeg"
+    },
+    {
+      "title": "Jan Dark'ın Öteki Ölümü",
+      "days": [
+        "2027-01-28"
+      ],
+      "kind": "theatre",
+      "time": "20:30",
+      "venue": "Moda Sahnesi Büyük Salon",
+      "area": "Kadıköy",
+      "price": "942 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/jean-darcin-oteki-olumu/18951703",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/jean-darcin-oteki-olumu",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/jan-darkin-oteki-olumu-2025931857435b3693cb38d3440e860304e2f2409b09.jpg"
+    },
+    {
+      "title": "Ali Poyrazoğlu 'Şıngır Şıngır Beyoğlu",
+      "days": [
+        "2027-01-28"
+      ],
+      "kind": "theatre",
+      "time": "21:00",
+      "venue": "Bostancı Gösteri Merkezi",
+      "area": "Bostancı/Kadıköy",
+      "price": "1.250 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/ali-poyrazoglu-singir-singir-beyoglu/18853468",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/ali-poyrazoglu-singir-singir-beyoglu",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/264829f20756435a801fdf5fa58238db.jpg"
+    },
+    {
+      "title": "Sarp Apak - Tek Kişilik Gösteri",
+      "days": [
+        "2027-01-28"
+      ],
+      "kind": "theatre",
+      "time": "21:00",
+      "venue": "Paribu Art Ana Sahne",
+      "area": "Hasanpaşa/Kadıköy",
+      "price": "1.000 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/sarp-apak-tek-kisilik-gosteri/18917238",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/sarp-apak-tek-kisilik-gosteri",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/sarp-apak-tek-kisilik-gosteri-202461394556f891fdfba3c940cebcfcda7ddeb36e3f.jpg"
+    },
+    {
+      "title": "Ceren Gündoğdu",
+      "days": [
+        "2027-01-28"
+      ],
+      "kind": "concert",
+      "time": "21:30",
+      "venue": "Paribu Art Yan Sahne",
+      "area": "Hasanpaşa/Kadıköy",
+      "price": "1.500 ₺",
+      "url": "https://biletinial.com/tr-tr/muzik/ceren-gundogdu-konseri/18981861",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/muzik/ceren-gundogdu-konseri",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ceren-gundogdu-konseri-202611281351392eb916cc16b94515b234c48efa08f639.png"
     }
   ],
   "cinemas": [],
-  "omitted_records": 12,
+  "omitted_records": 14,
   "research_note": "Biletinial preferred venues swept by scripts/istanbul-scrape.mjs on 2026-12-01. Regular cinema sessions are listed times; their price and seat availability are not verified. 1 records from other sources were carried over from the previous payload without re-checking. ",
   "sources": [
     {
