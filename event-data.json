@@ -1,10 +1,10 @@
 {
   "city": "Istanbul",
   "timezone": "Europe/Istanbul",
-  "lastUpdated": "2026-11-30",
+  "lastUpdated": "2026-12-01",
   "range": {
-    "start": "2026-11-30",
-    "end": "2026-12-19"
+    "start": "2026-12-01",
+    "end": "2026-12-20"
   },
   "preferences": {
     "owned_events_visible": true,
@@ -14,322 +14,6 @@
     "excluded_artists": []
   },
   "events": [
-    {
-      "days": [
-        "2026-11-30"
-      ],
-      "title": "Her Şey Ortada",
-      "kind": "film",
-      "time": "11:30",
-      "venue": "Kadıköy Sineması",
-      "area": "Kadıköy",
-      "price": "price unavailable",
-      "url": "https://biletinial.com/tr-tr/sinema/her-sey-ortada?cinemaBranchId=5603",
-      "availability": "listed",
-      "owned": false,
-      "formats": [
-        "Türkçe Altyazılı"
-      ],
-      "note": "Session times listed; ticket price and seat availability not verified.",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/her-sey-ortada-20261019101841a24724df5213495b8e4e699ab296cc0f.png"
-    },
-    {
-      "days": [
-        "2026-11-30"
-      ],
-      "title": "Kağıttan Kaplan",
-      "kind": "film",
-      "time": "11:30, 17:10",
-      "times": [
-        "11:30",
-        "17:10"
-      ],
-      "venue": "Kadıköy Sineması",
-      "area": "Kadıköy",
-      "price": "price unavailable",
-      "url": "https://biletinial.com/tr-tr/sinema/kagittan-kaplan?cinemaBranchId=5603",
-      "availability": "listed",
-      "owned": false,
-      "formats": [
-        "Türkçe Altyazılı"
-      ],
-      "note": "Session times listed; ticket price and seat availability not verified.",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/kagittan-kaplan-2026102114715d26afffaadc64cc38240382a2a7df552.jpg"
-    },
-    {
-      "days": [
-        "2026-11-30"
-      ],
-      "title": "Vahşi At Dokuz",
-      "kind": "film",
-      "time": "11:30, 18:45",
-      "times": [
-        "11:30",
-        "18:45"
-      ],
-      "venue": "Caddebostan CKM Sineması",
-      "area": "Kadıköy",
-      "price": "price unavailable",
-      "url": "https://biletinial.com/tr-tr/sinema/vahsi-at-dokuz?cinemaBranchId=8773",
-      "availability": "listed",
-      "owned": false,
-      "formats": [
-        "Türkçe Altyazılı"
-      ],
-      "note": "Session times listed; ticket price and seat availability not verified.",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/vahsi-at-dokuz-20261027168172e3415de25694f498e0f44c5d99c8f05.png"
-    },
-    {
-      "days": [
-        "2026-11-30"
-      ],
-      "title": "Zor Baba 4",
-      "kind": "film",
-      "time": "12:15, 14:30, 16:45, 19:00, 21:15",
-      "times": [
-        "12:15",
-        "14:30",
-        "16:45",
-        "19:00",
-        "21:15"
-      ],
-      "venue": "Caddebostan CKM Sineması",
-      "area": "Kadıköy",
-      "price": "price unavailable",
-      "url": "https://biletinial.com/tr-tr/sinema/zor-baba-4?cinemaBranchId=8773",
-      "availability": "listed",
-      "owned": false,
-      "formats": [
-        "Türkçe Altyazılı"
-      ],
-      "note": "Session times listed; ticket price and seat availability not verified.",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/zor-baba-4-20261027158484cdf0649ed784224b95f3f3ec0826c01.png"
-    },
-    {
-      "days": [
-        "2026-11-30"
-      ],
-      "title": "İdeal Koca",
-      "kind": "film",
-      "time": "12:30, 14:45, 17:00, 19:15, 21:30",
-      "times": [
-        "12:30",
-        "14:45",
-        "17:00",
-        "19:15",
-        "21:30"
-      ],
-      "venue": "Caddebostan CKM Sineması",
-      "area": "Kadıköy",
-      "price": "price unavailable",
-      "url": "https://biletinial.com/tr-tr/sinema/ideal-koca?cinemaBranchId=8773",
-      "availability": "listed",
-      "owned": false,
-      "formats": [
-        "Türkçe Altyazılı"
-      ],
-      "note": "Session times listed; ticket price and seat availability not verified.",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ideal-koca-202610301753604dadc4954ef4690b6916830fc4c11e8.png"
-    },
-    {
-      "days": [
-        "2026-11-30"
-      ],
-      "title": "Ben, Rocky",
-      "kind": "film",
-      "time": "12:45, 18:15, 21:00",
-      "times": [
-        "12:45",
-        "18:15",
-        "21:00"
-      ],
-      "venue": "Caddebostan CKM Sineması",
-      "area": "Kadıköy",
-      "price": "price unavailable",
-      "url": "https://biletinial.com/tr-tr/sinema/ben-rocky?cinemaBranchId=8773",
-      "availability": "listed",
-      "owned": false,
-      "formats": [
-        "Türkçe Altyazılı"
-      ],
-      "note": "Session times listed; ticket price and seat availability not verified.",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ben-rocky-20261191116216fd6e5db97684b6bae36b2290e1c5012.png"
-    },
-    {
-      "days": [
-        "2026-11-30"
-      ],
-      "title": "Artakalan",
-      "kind": "film",
-      "time": "13:40, 18:00, 21:15",
-      "times": [
-        "13:40",
-        "18:00",
-        "21:15"
-      ],
-      "venue": "Kadıköy Sineması",
-      "area": "Kadıköy",
-      "price": "price unavailable",
-      "url": "https://biletinial.com/tr-tr/sinema/artakalan?cinemaBranchId=5603",
-      "availability": "listed",
-      "owned": false,
-      "formats": [
-        "Türkçe"
-      ],
-      "note": "Session times listed; ticket price and seat availability not verified.",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/artakalan-202610201632115a0c703eef664920bd44f3d3ee8d20ac.png"
-    },
-    {
-      "days": [
-        "2026-11-30"
-      ],
-      "title": "Buruk Noel",
-      "kind": "film",
-      "time": "14:00",
-      "venue": "Caddebostan CKM Sineması",
-      "area": "Kadıköy",
-      "price": "price unavailable",
-      "url": "https://biletinial.com/tr-tr/sinema/buruk-noel?cinemaBranchId=8773",
-      "availability": "listed",
-      "owned": false,
-      "formats": [
-        "Türkçe Altyazılı"
-      ],
-      "note": "Session times listed; ticket price and seat availability not verified.",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/buruk-noel-202679144526cbe33f1e05b7404eb5f3026009e9d03d.png"
-    },
-    {
-      "days": [
-        "2026-11-30"
-      ],
-      "title": "Ben, Rocky",
-      "kind": "film",
-      "time": "14:50",
-      "venue": "Kadıköy Sineması",
-      "area": "Kadıköy",
-      "price": "price unavailable",
-      "url": "https://biletinial.com/tr-tr/sinema/ben-rocky?cinemaBranchId=5603",
-      "availability": "listed",
-      "owned": false,
-      "formats": [
-        "Türkçe Altyazılı"
-      ],
-      "note": "Session times listed; ticket price and seat availability not verified.",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ben-rocky-20261191116216fd6e5db97684b6bae36b2290e1c5012.png"
-    },
-    {
-      "days": [
-        "2026-11-30"
-      ],
-      "title": "En Sevdiğim",
-      "kind": "film",
-      "time": "15:30",
-      "venue": "Caddebostan CKM Sineması",
-      "area": "Kadıköy",
-      "price": "price unavailable",
-      "url": "https://biletinial.com/tr-tr/sinema/en-sevdigim?cinemaBranchId=8773",
-      "availability": "listed",
-      "owned": false,
-      "formats": [
-        "Türkçe Altyazılı"
-      ],
-      "note": "Session times listed; ticket price and seat availability not verified.",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/en-sevdigim-20269151633015c661b1497642b8afe0f3fbd8015601.png"
-    },
-    {
-      "days": [
-        "2026-11-30"
-      ],
-      "title": "İdeal Koca",
-      "kind": "film",
-      "time": "16:00, 19:15",
-      "times": [
-        "16:00",
-        "19:15"
-      ],
-      "venue": "Kadıköy Sineması",
-      "area": "Kadıköy",
-      "price": "price unavailable",
-      "url": "https://biletinial.com/tr-tr/sinema/ideal-koca?cinemaBranchId=5603",
-      "availability": "listed",
-      "owned": false,
-      "formats": [
-        "Türkçe Altyazılı"
-      ],
-      "note": "Session times listed; ticket price and seat availability not verified.",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ideal-koca-202610301753604dadc4954ef4690b6916830fc4c11e8.png"
-    },
-    {
-      "days": [
-        "2026-11-30"
-      ],
-      "title": "Artakalan",
-      "kind": "film",
-      "time": "16:15, 21:15",
-      "times": [
-        "16:15",
-        "21:15"
-      ],
-      "venue": "Caddebostan CKM Sineması",
-      "area": "Kadıköy",
-      "price": "price unavailable",
-      "url": "https://biletinial.com/tr-tr/sinema/artakalan?cinemaBranchId=8773",
-      "availability": "listed",
-      "owned": false,
-      "formats": [
-        "Türkçe"
-      ],
-      "note": "Session times listed; ticket price and seat availability not verified.",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/artakalan-202610201632115a0c703eef664920bd44f3d3ee8d20ac.png"
-    },
-    {
-      "title": "Metamorfoz",
-      "days": [
-        "2026-11-30"
-      ],
-      "kind": "theatre",
-      "time": "20:30",
-      "venue": "Caddebostan Kültür Merkezi A Salonu",
-      "area": "Kadıköy",
-      "price": "560 ₺",
-      "url": "https://biletinial.com/tr-tr/tiyatro/metamorfoz/18758741",
-      "availability": "available",
-      "source": "https://biletinial.com/tr-tr/tiyatro/metamorfoz",
-      "owned": false,
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/metamorfoz-20251112173657c76aff071e3543638655b862b358fa5f.jpg"
-    },
-    {
-      "title": "Özel Bir Rica",
-      "days": [
-        "2026-11-30"
-      ],
-      "kind": "theatre",
-      "time": "20:30",
-      "venue": "Kadıköy Eğitim Sahnesi",
-      "area": "Kadıköy",
-      "price": "1.148 ₺",
-      "url": "https://biletinial.com/tr-tr/tiyatro/ozel-bir-rica/18730260",
-      "availability": "available",
-      "source": "https://biletinial.com/tr-tr/tiyatro/ozel-bir-rica",
-      "owned": false,
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ozel-bir-rica-20269301314258603391089d7481da6570cae6e64db78.jpg"
-    },
-    {
-      "title": "Sabotaj",
-      "days": [
-        "2026-11-30"
-      ],
-      "kind": "theatre",
-      "time": "20:30",
-      "venue": "Caddebostan Kültür Merkezi Büyük Salon",
-      "area": "Kadıköy",
-      "price": "896 ₺",
-      "url": "https://biletinial.com/tr-tr/tiyatro/sabotaj-tiyatro-oyunu/18764831",
-      "availability": "available",
-      "source": "https://biletinial.com/tr-tr/tiyatro/sabotaj-tiyatro-oyunu",
-      "owned": false,
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/sabotaj-20241120102127411c958a940b486cbabec358ba2eb9d6.png"
-    },
     {
       "days": [
         "2026-12-01"
@@ -601,38 +285,6 @@
       ],
       "note": "Session times listed; ticket price and seat availability not verified.",
       "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/artakalan-202610201632115a0c703eef664920bd44f3d3ee8d20ac.png"
-    },
-    {
-      "title": "Toz",
-      "days": [
-        "2026-12-01"
-      ],
-      "kind": "theatre",
-      "time": "19:00",
-      "venue": "Caddebostan Kültür Merkezi Büyük Salon",
-      "area": "Kadıköy",
-      "price": "1.430 ₺",
-      "url": "https://biletinial.com/tr-tr/tiyatro/toz-tiyatro-oyunu/18795271",
-      "availability": "available",
-      "source": "https://biletinial.com/tr-tr/tiyatro/toz-tiyatro-oyunu",
-      "owned": false,
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/toz-2026911143510266fdb84890d461eb600bd813f0e5553.jpg"
-    },
-    {
-      "title": "Toz",
-      "days": [
-        "2026-12-01"
-      ],
-      "kind": "theatre",
-      "time": "21:00",
-      "venue": "Caddebostan Kültür Merkezi Büyük Salon",
-      "area": "Kadıköy",
-      "price": "1.430 ₺",
-      "url": "https://biletinial.com/tr-tr/tiyatro/toz-tiyatro-oyunu/18795272",
-      "availability": "available",
-      "source": "https://biletinial.com/tr-tr/tiyatro/toz-tiyatro-oyunu",
-      "owned": false,
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/toz-2026911143510266fdb84890d461eb600bd813f0e5553.jpg"
     },
     {
       "days": [
@@ -972,6 +624,21 @@
       "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/b94518d8b24145bfb3b5c41420674c9d.jpg"
     },
     {
+      "days": [
+        "2026-12-02"
+      ],
+      "title": "Mutluluğun Kristali",
+      "kind": "film",
+      "time": "20:30",
+      "venue": "Kadıköy Sineması",
+      "area": "Kadıköy",
+      "price": "314,99 ₺",
+      "url": "https://biletinial.com/tr-tr/etkinlik/mutlulugun-kristali-film-gosterimi?cinemaBranchId=5603",
+      "availability": "available",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/mutlulugun-kristali-film-gosterimi-20261119143628cee21a5ccfb545d789c64811dffdecfd.jpg"
+    },
+    {
       "title": "Örtbas",
       "days": [
         "2026-12-02"
@@ -1302,7 +969,7 @@
         "Türkçe"
       ],
       "note": "Session times listed; ticket price and seat availability not verified.",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/karanlikta-islik-calanlar-202610301636578b37e1da11474336a6cfb265b7191f7d.png"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/karanlikta-islik-calanlar-2026113011316e902ecf6b8f6404eb054eed901af46a7.png"
     },
     {
       "title": "Örtbas",
@@ -1345,7 +1012,7 @@
       ],
       "title": "2 Aile Arasında",
       "kind": "film",
-      "time": "11:30, 12:30, 14:30, 15:15, 17:30, 18:15, 20:00, 20:30, 21:15, 22:45, 23:30, 23:59",
+      "time": "11:30, 12:30, 14:30, 15:15, 17:30, 18:15, 20:00, 20:30, 21:15, 21:30, 22:45, 23:30, 23:59",
       "times": [
         "11:30",
         "12:30",
@@ -1356,6 +1023,7 @@
         "20:00",
         "20:30",
         "21:15",
+        "21:30",
         "22:45",
         "23:30",
         "23:59"
@@ -1371,6 +1039,121 @@
       ],
       "note": "Session times listed; ticket price and seat availability not verified.",
       "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/2-aile-arasinda-202610161726187e5f15a5c9c342a88dc05da3bf2bb585.png"
+    },
+    {
+      "days": [
+        "2026-12-04"
+      ],
+      "title": "Bir Arada Yalnız",
+      "kind": "film",
+      "time": "12:00",
+      "venue": "Caddebostan CKM Sineması",
+      "area": "Kadıköy",
+      "price": "price unavailable",
+      "url": "https://biletinial.com/tr-tr/sinema/bir-arada-yalniz?cinemaBranchId=8773",
+      "availability": "listed",
+      "owned": false,
+      "formats": [
+        "Türkçe"
+      ],
+      "note": "Session times listed; ticket price and seat availability not verified.",
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/bir-arada-yalniz-20261117171789841902a992c4552b126f9d63d61f4d4.jpg"
+    },
+    {
+      "days": [
+        "2026-12-04"
+      ],
+      "title": "Zor Baba 4",
+      "kind": "film",
+      "time": "13:00",
+      "venue": "Caddebostan CKM Sineması",
+      "area": "Kadıköy",
+      "price": "price unavailable",
+      "url": "https://biletinial.com/tr-tr/sinema/zor-baba-4?cinemaBranchId=8773",
+      "availability": "listed",
+      "owned": false,
+      "formats": [
+        "Türkçe Altyazılı"
+      ],
+      "note": "Session times listed; ticket price and seat availability not verified.",
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/zor-baba-4-20261027158484cdf0649ed784224b95f3f3ec0826c01.png"
+    },
+    {
+      "days": [
+        "2026-12-04"
+      ],
+      "title": "İdeal Koca",
+      "kind": "film",
+      "time": "14:30, 16:45",
+      "times": [
+        "14:30",
+        "16:45"
+      ],
+      "venue": "Caddebostan CKM Sineması",
+      "area": "Kadıköy",
+      "price": "price unavailable",
+      "url": "https://biletinial.com/tr-tr/sinema/ideal-koca?cinemaBranchId=8773",
+      "availability": "listed",
+      "owned": false,
+      "formats": [
+        "Türkçe Altyazılı"
+      ],
+      "note": "Session times listed; ticket price and seat availability not verified.",
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ideal-koca-202610301753604dadc4954ef4690b6916830fc4c11e8.png"
+    },
+    {
+      "days": [
+        "2026-12-04"
+      ],
+      "title": "Vahşi At Dokuz",
+      "kind": "film",
+      "time": "15:00",
+      "venue": "Caddebostan CKM Sineması",
+      "area": "Kadıköy",
+      "price": "price unavailable",
+      "url": "https://biletinial.com/tr-tr/sinema/vahsi-at-dokuz?cinemaBranchId=8773",
+      "availability": "listed",
+      "owned": false,
+      "formats": [
+        "Türkçe Altyazılı"
+      ],
+      "note": "Session times listed; ticket price and seat availability not verified.",
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/vahsi-at-dokuz-20261027168172e3415de25694f498e0f44c5d99c8f05.png"
+    },
+    {
+      "title": "Ground Zero Festival",
+      "days": [
+        "2026-12-04"
+      ],
+      "kind": "concert",
+      "time": "17:00",
+      "venue": "Paribu ART Ana Sahne - Ayakta",
+      "area": "Hasanpaşa/Kadıköy",
+      "price": "625 ₺",
+      "url": "https://biletinial.com/tr-tr/muzik/ground-zero-festival/18915821",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/muzik/ground-zero-festival",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ground-zero-festival-20261116143012c4619b6023174056b8b254a1345cb383.jpg"
+    },
+    {
+      "days": [
+        "2026-12-04"
+      ],
+      "title": "Ben, Rocky",
+      "kind": "film",
+      "time": "17:15",
+      "venue": "Caddebostan CKM Sineması",
+      "area": "Kadıköy",
+      "price": "price unavailable",
+      "url": "https://biletinial.com/tr-tr/sinema/ben-rocky?cinemaBranchId=8773",
+      "availability": "listed",
+      "owned": false,
+      "formats": [
+        "Türkçe Altyazılı"
+      ],
+      "note": "Session times listed; ticket price and seat availability not verified.",
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ben-rocky-20261191116216fd6e5db97684b6bae36b2290e1c5012.png"
     },
     {
       "title": "Canerce Standup",
@@ -1389,20 +1172,23 @@
       "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/canerce-standup-2026727939173b8a743775a04c998ce89c7b5ca6462c.png"
     },
     {
-      "title": "Bir Baba Hamlet",
       "days": [
         "2026-12-04"
       ],
-      "kind": "theatre",
-      "time": "20:30",
-      "venue": "Caddebostan Kültür Merkezi Büyük Salon",
+      "title": "Karanlıkta Islık Çalanlar",
+      "kind": "film",
+      "time": "19:00",
+      "venue": "Caddebostan CKM Sineması",
       "area": "Kadıköy",
-      "price": "1.512 ₺",
-      "url": "https://biletinial.com/tr-tr/tiyatro/bir-baba-hamlet/18877383",
-      "availability": "available",
-      "source": "https://biletinial.com/tr-tr/tiyatro/bir-baba-hamlet",
+      "price": "price unavailable",
+      "url": "https://biletinial.com/tr-tr/sinema/karanlikta-islik-calanlar?cinemaBranchId=8773",
+      "availability": "listed",
       "owned": false,
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/bir-baba-hamlet-202523112794fbc851b1a764fb99bff907373bfc1e4.jpg"
+      "formats": [
+        "Türkçe"
+      ],
+      "note": "Session times listed; ticket price and seat availability not verified.",
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/karanlikta-islik-calanlar-2026113011316e902ecf6b8f6404eb054eed901af46a7.png"
     },
     {
       "title": "Doğu Ekspresinde Cinayet",
@@ -1454,6 +1240,40 @@
     },
     {
       "days": [
+        "2026-12-04"
+      ],
+      "title": "Yoluşma - Melikşah Altuntaş X Eralp Alper",
+      "kind": "film",
+      "time": "21:00",
+      "venue": "Kadıköy Sineması",
+      "area": "Kadıköy",
+      "price": "900 ₺",
+      "url": "https://biletinial.com/tr-tr/etkinlik/yolusma-meliksah-altuntas-x-eralp-alper?cinemaBranchId=5603",
+      "availability": "available",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/yolusma-meliksah-altuntas-x-eralp-alper-20261121203144d70f4319c98341cba177f96aea19c088.jpg"
+    },
+    {
+      "days": [
+        "2026-12-05"
+      ],
+      "title": "Küçük Mamut",
+      "kind": "film",
+      "time": "11:30",
+      "venue": "Caddebostan CKM Sineması",
+      "area": "Kadıköy",
+      "price": "price unavailable",
+      "url": "https://biletinial.com/tr-tr/sinema/kucuk-mamut?cinemaBranchId=8773",
+      "availability": "listed",
+      "owned": false,
+      "formats": [
+        "Türkçe Dublaj"
+      ],
+      "note": "Session times listed; ticket price and seat availability not verified.",
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/kucuk-mamut-202610715173005acc2e0fb7740cca9d98239d88a5cb3.jpg"
+    },
+    {
+      "days": [
         "2026-12-05"
       ],
       "title": "2 Aile Arasında",
@@ -1484,6 +1304,25 @@
       "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/2-aile-arasinda-202610161726187e5f15a5c9c342a88dc05da3bf2bb585.png"
     },
     {
+      "days": [
+        "2026-12-05"
+      ],
+      "title": "Karanlıkta Islık Çalanlar",
+      "kind": "film",
+      "time": "12:00",
+      "venue": "Caddebostan CKM Sineması",
+      "area": "Kadıköy",
+      "price": "price unavailable",
+      "url": "https://biletinial.com/tr-tr/sinema/karanlikta-islik-calanlar?cinemaBranchId=8773",
+      "availability": "listed",
+      "owned": false,
+      "formats": [
+        "Türkçe"
+      ],
+      "note": "Session times listed; ticket price and seat availability not verified.",
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/karanlikta-islik-calanlar-2026113011316e902ecf6b8f6404eb054eed901af46a7.png"
+    },
+    {
       "title": "Çizmeli Kedi Müzikal Çocuk Oyunu",
       "days": [
         "2026-12-05"
@@ -1498,6 +1337,22 @@
       "source": "https://biletinial.com/tr-tr/tiyatro/cizmeli-kedi-muzikli-cocuk-oyunu",
       "owned": false,
       "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/cizmeli-kedi-muzikal-cocuk-oyunu-2026107204250208a9f0024034c2eb651cb2bd778af76.jpg"
+    },
+    {
+      "title": "Ground Zero Festival",
+      "days": [
+        "2026-12-05"
+      ],
+      "kind": "concert",
+      "time": "13:00",
+      "venue": "Paribu ART Ana Sahne - Ayakta",
+      "area": "Hasanpaşa/Kadıköy",
+      "price": "625 ₺",
+      "url": "https://biletinial.com/tr-tr/muzik/ground-zero-festival/18915822",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/muzik/ground-zero-festival",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ground-zero-festival-20261116143012c4619b6023174056b8b254a1345cb383.jpg"
     },
     {
       "title": "Nazik Korsan Piyu",
@@ -1532,6 +1387,49 @@
       "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/uyuyan-guzel-cocuk-balesi-2026111011524ae6f1eafe2a74eb8a87287024bf1e9ba.jpg"
     },
     {
+      "days": [
+        "2026-12-05"
+      ],
+      "title": "Zor Baba 4",
+      "kind": "film",
+      "time": "13:00",
+      "venue": "Caddebostan CKM Sineması",
+      "area": "Kadıköy",
+      "price": "price unavailable",
+      "url": "https://biletinial.com/tr-tr/sinema/zor-baba-4?cinemaBranchId=8773",
+      "availability": "listed",
+      "owned": false,
+      "formats": [
+        "Türkçe Altyazılı"
+      ],
+      "note": "Session times listed; ticket price and seat availability not verified.",
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/zor-baba-4-20261027158484cdf0649ed784224b95f3f3ec0826c01.png"
+    },
+    {
+      "days": [
+        "2026-12-05"
+      ],
+      "title": "İdeal Koca",
+      "kind": "film",
+      "time": "14:30, 16:45, 21:30",
+      "times": [
+        "14:30",
+        "16:45",
+        "21:30"
+      ],
+      "venue": "Caddebostan CKM Sineması",
+      "area": "Kadıköy",
+      "price": "price unavailable",
+      "url": "https://biletinial.com/tr-tr/sinema/ideal-koca?cinemaBranchId=8773",
+      "availability": "listed",
+      "owned": false,
+      "formats": [
+        "Türkçe Altyazılı"
+      ],
+      "note": "Session times listed; ticket price and seat availability not verified.",
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ideal-koca-202610301753604dadc4954ef4690b6916830fc4c11e8.png"
+    },
+    {
       "title": "Çizmeli Kedi Müzikal Çocuk Oyunu",
       "days": [
         "2026-12-05"
@@ -1564,6 +1462,25 @@
       "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/uyuyan-guzel-cocuk-balesi-2026111011524ae6f1eafe2a74eb8a87287024bf1e9ba.jpg"
     },
     {
+      "days": [
+        "2026-12-05"
+      ],
+      "title": "Vahşi At Dokuz",
+      "kind": "film",
+      "time": "15:00",
+      "venue": "Caddebostan CKM Sineması",
+      "area": "Kadıköy",
+      "price": "price unavailable",
+      "url": "https://biletinial.com/tr-tr/sinema/vahsi-at-dokuz?cinemaBranchId=8773",
+      "availability": "listed",
+      "owned": false,
+      "formats": [
+        "Türkçe Altyazılı"
+      ],
+      "note": "Session times listed; ticket price and seat availability not verified.",
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/vahsi-at-dokuz-20261027168172e3415de25694f498e0f44c5d99c8f05.png"
+    },
+    {
       "title": "Örtbas",
       "days": [
         "2026-12-05"
@@ -1578,6 +1495,25 @@
       "source": "https://biletinial.com/tr-tr/tiyatro/ortbas",
       "owned": false,
       "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ortbas-20261131794e21a75c779c949d781615ca1e0c57439.jpg"
+    },
+    {
+      "days": [
+        "2026-12-05"
+      ],
+      "title": "Ben, Rocky",
+      "kind": "film",
+      "time": "17:15",
+      "venue": "Caddebostan CKM Sineması",
+      "area": "Kadıköy",
+      "price": "price unavailable",
+      "url": "https://biletinial.com/tr-tr/sinema/ben-rocky?cinemaBranchId=8773",
+      "availability": "listed",
+      "owned": false,
+      "formats": [
+        "Türkçe Altyazılı"
+      ],
+      "note": "Session times listed; ticket price and seat availability not verified.",
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ben-rocky-20261191116216fd6e5db97684b6bae36b2290e1c5012.png"
     },
     {
       "days": [
@@ -1613,6 +1549,25 @@
       "source": "https://biletinial.com/tr-tr/tiyatro/karagoz-araniyor-iskirlak-moda",
       "owned": false,
       "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/karagoz-araniyor-iskirlak-202665165031cb5ba95314284d0f9a6b6eefdf7e407d.jpeg"
+    },
+    {
+      "days": [
+        "2026-12-05"
+      ],
+      "title": "Bir Arada Yalnız",
+      "kind": "film",
+      "time": "19:00",
+      "venue": "Caddebostan CKM Sineması",
+      "area": "Kadıköy",
+      "price": "price unavailable",
+      "url": "https://biletinial.com/tr-tr/sinema/bir-arada-yalniz?cinemaBranchId=8773",
+      "availability": "listed",
+      "owned": false,
+      "formats": [
+        "Türkçe"
+      ],
+      "note": "Session times listed; ticket price and seat availability not verified.",
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/bir-arada-yalniz-20261117171789841902a992c4552b126f9d63d61f4d4.jpg"
     },
     {
       "title": "Doğu Ekspresinde Cinayet",
@@ -1664,11 +1619,45 @@
     },
     {
       "days": [
+        "2026-12-05"
+      ],
+      "title": "Bir Metin Erksan Korkusu \"Şeytan\"",
+      "kind": "film",
+      "time": "21:30",
+      "venue": "Kadıköy Sineması",
+      "area": "Kadıköy",
+      "price": "314,99 ₺",
+      "url": "https://biletinial.com/tr-tr/etkinlik/bir-metin-erksan-korkusu-seytan?cinemaBranchId=5603",
+      "availability": "available",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/bir-metin-erksan-korkusu-seytan-202611410855b1e6444978ea4cebad28e0fdc87c40f9.png"
+    },
+    {
+      "days": [
+        "2026-12-06"
+      ],
+      "title": "Küçük Mamut",
+      "kind": "film",
+      "time": "11:30",
+      "venue": "Caddebostan CKM Sineması",
+      "area": "Kadıköy",
+      "price": "price unavailable",
+      "url": "https://biletinial.com/tr-tr/sinema/kucuk-mamut?cinemaBranchId=8773",
+      "availability": "listed",
+      "owned": false,
+      "formats": [
+        "Türkçe Dublaj"
+      ],
+      "note": "Session times listed; ticket price and seat availability not verified.",
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/kucuk-mamut-202610715173005acc2e0fb7740cca9d98239d88a5cb3.jpg"
+    },
+    {
+      "days": [
         "2026-12-06"
       ],
       "title": "2 Aile Arasında",
       "kind": "film",
-      "time": "11:30, 12:30, 14:30, 15:15, 17:30, 18:15, 20:30, 21:15",
+      "time": "11:30, 12:30, 14:30, 15:15, 17:30, 18:15, 20:00, 20:30, 21:15",
       "times": [
         "11:30",
         "12:30",
@@ -1676,6 +1665,7 @@
         "15:15",
         "17:30",
         "18:15",
+        "20:00",
         "20:30",
         "21:15"
       ],
@@ -1690,6 +1680,25 @@
       ],
       "note": "Session times listed; ticket price and seat availability not verified.",
       "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/2-aile-arasinda-202610161726187e5f15a5c9c342a88dc05da3bf2bb585.png"
+    },
+    {
+      "days": [
+        "2026-12-06"
+      ],
+      "title": "Bir Arada Yalnız",
+      "kind": "film",
+      "time": "12:00",
+      "venue": "Caddebostan CKM Sineması",
+      "area": "Kadıköy",
+      "price": "price unavailable",
+      "url": "https://biletinial.com/tr-tr/sinema/bir-arada-yalniz?cinemaBranchId=8773",
+      "availability": "listed",
+      "owned": false,
+      "formats": [
+        "Türkçe"
+      ],
+      "note": "Session times listed; ticket price and seat availability not verified.",
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/bir-arada-yalniz-20261117171789841902a992c4552b126f9d63d61f4d4.jpg"
     },
     {
       "title": "Oz Büyücüsü Zümrüt Şehir Krallığı",
@@ -1724,6 +1733,25 @@
       "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ruyalar-sandigi-2025107113537685c656ab98a40a3acef9df26714de1d.jpg"
     },
     {
+      "days": [
+        "2026-12-06"
+      ],
+      "title": "Zor Baba 4",
+      "kind": "film",
+      "time": "13:00",
+      "venue": "Caddebostan CKM Sineması",
+      "area": "Kadıköy",
+      "price": "price unavailable",
+      "url": "https://biletinial.com/tr-tr/sinema/zor-baba-4?cinemaBranchId=8773",
+      "availability": "listed",
+      "owned": false,
+      "formats": [
+        "Türkçe Altyazılı"
+      ],
+      "note": "Session times listed; ticket price and seat availability not verified.",
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/zor-baba-4-20261027158484cdf0649ed784224b95f3f3ec0826c01.png"
+    },
+    {
       "title": "Ho Ho Ho! Müzikali",
       "days": [
         "2026-12-06"
@@ -1738,6 +1766,30 @@
       "source": "https://biletinial.com/tr-tr/tiyatro/ho-ho-ho-muzikali",
       "owned": false,
       "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ho-ho-ho-muzikali-20269141422487c14b795bc544339bb11a60646c26590.jpg"
+    },
+    {
+      "days": [
+        "2026-12-06"
+      ],
+      "title": "İdeal Koca",
+      "kind": "film",
+      "time": "14:30, 16:45, 21:30",
+      "times": [
+        "14:30",
+        "16:45",
+        "21:30"
+      ],
+      "venue": "Caddebostan CKM Sineması",
+      "area": "Kadıköy",
+      "price": "price unavailable",
+      "url": "https://biletinial.com/tr-tr/sinema/ideal-koca?cinemaBranchId=8773",
+      "availability": "listed",
+      "owned": false,
+      "formats": [
+        "Türkçe Altyazılı"
+      ],
+      "note": "Session times listed; ticket price and seat availability not verified.",
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ideal-koca-202610301753604dadc4954ef4690b6916830fc4c11e8.png"
     },
     {
       "title": "Oz Büyücüsü Zümrüt Şehir Krallığı",
@@ -1772,6 +1824,25 @@
       "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ruyalar-sandigi-2025107113537685c656ab98a40a3acef9df26714de1d.jpg"
     },
     {
+      "days": [
+        "2026-12-06"
+      ],
+      "title": "Vahşi At Dokuz",
+      "kind": "film",
+      "time": "15:00",
+      "venue": "Caddebostan CKM Sineması",
+      "area": "Kadıköy",
+      "price": "price unavailable",
+      "url": "https://biletinial.com/tr-tr/sinema/vahsi-at-dokuz?cinemaBranchId=8773",
+      "availability": "listed",
+      "owned": false,
+      "formats": [
+        "Türkçe Altyazılı"
+      ],
+      "note": "Session times listed; ticket price and seat availability not verified.",
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/vahsi-at-dokuz-20261027168172e3415de25694f498e0f44c5d99c8f05.png"
+    },
+    {
       "title": "Bütün Çılgınlar Sever Beni",
       "days": [
         "2026-12-06"
@@ -1804,6 +1875,44 @@
       "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/dogu-ekspresinde-cinayet-2026828173908ecb8a69230248f5a162a9303eaa8c14.jpg"
     },
     {
+      "days": [
+        "2026-12-06"
+      ],
+      "title": "Ben, Rocky",
+      "kind": "film",
+      "time": "17:15",
+      "venue": "Caddebostan CKM Sineması",
+      "area": "Kadıköy",
+      "price": "price unavailable",
+      "url": "https://biletinial.com/tr-tr/sinema/ben-rocky?cinemaBranchId=8773",
+      "availability": "listed",
+      "owned": false,
+      "formats": [
+        "Türkçe Altyazılı"
+      ],
+      "note": "Session times listed; ticket price and seat availability not verified.",
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ben-rocky-20261191116216fd6e5db97684b6bae36b2290e1c5012.png"
+    },
+    {
+      "days": [
+        "2026-12-06"
+      ],
+      "title": "Karanlıkta Islık Çalanlar",
+      "kind": "film",
+      "time": "19:00",
+      "venue": "Caddebostan CKM Sineması",
+      "area": "Kadıköy",
+      "price": "price unavailable",
+      "url": "https://biletinial.com/tr-tr/sinema/karanlikta-islik-calanlar?cinemaBranchId=8773",
+      "availability": "listed",
+      "owned": false,
+      "formats": [
+        "Türkçe"
+      ],
+      "note": "Session times listed; ticket price and seat availability not verified.",
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/karanlikta-islik-calanlar-2026113011316e902ecf6b8f6404eb054eed901af46a7.png"
+    },
+    {
       "title": "Bütün Çılgınlar Sever Beni",
       "days": [
         "2026-12-06"
@@ -1828,7 +1937,7 @@
       "time": "20:00",
       "venue": "Caddebostan Kültür Merkezi A Salonu",
       "area": "Kadıköy",
-      "price": "560 ₺",
+      "price": "392 ₺",
       "url": "https://biletinial.com/tr-tr/tiyatro/99-problem/18835599",
       "availability": "available",
       "source": "https://biletinial.com/tr-tr/tiyatro/99-problem",
@@ -1865,7 +1974,50 @@
       "availability": "available",
       "source": "https://biletinial.com/tr-tr/tiyatro/oradan-bakinca-mutluyuz",
       "owned": false,
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/oradan-bakinca-mutluyuz-20269241772635d289b8cd8e4a018efbac1abe135229.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/oradan-bakinca-mutluyuz-20261123202116aef6c49ee91e4b8cb797be9c93d51568.jpg"
+    },
+    {
+      "days": [
+        "2026-12-07"
+      ],
+      "title": "Karanlıkta Islık Çalanlar",
+      "kind": "film",
+      "time": "12:00",
+      "venue": "Caddebostan CKM Sineması",
+      "area": "Kadıköy",
+      "price": "price unavailable",
+      "url": "https://biletinial.com/tr-tr/sinema/karanlikta-islik-calanlar?cinemaBranchId=8773",
+      "availability": "listed",
+      "owned": false,
+      "formats": [
+        "Türkçe"
+      ],
+      "note": "Session times listed; ticket price and seat availability not verified.",
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/karanlikta-islik-calanlar-2026113011316e902ecf6b8f6404eb054eed901af46a7.png"
+    },
+    {
+      "days": [
+        "2026-12-07"
+      ],
+      "title": "Artakalan",
+      "kind": "film",
+      "time": "12:00, 17:30, 20:30",
+      "times": [
+        "12:00",
+        "17:30",
+        "20:30"
+      ],
+      "venue": "Caddebostan CKM Sineması",
+      "area": "Kadıköy",
+      "price": "price unavailable",
+      "url": "https://biletinial.com/tr-tr/sinema/artakalan?cinemaBranchId=8773",
+      "availability": "listed",
+      "owned": false,
+      "formats": [
+        "Türkçe"
+      ],
+      "note": "Session times listed; ticket price and seat availability not verified.",
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/artakalan-202610201632115a0c703eef664920bd44f3d3ee8d20ac.png"
     },
     {
       "days": [
@@ -1873,11 +2025,13 @@
       ],
       "title": "2 Aile Arasında",
       "kind": "film",
-      "time": "12:30, 15:15, 18:15, 21:15",
+      "time": "12:30, 14:30, 15:15, 18:15, 20:30, 21:15",
       "times": [
         "12:30",
+        "14:30",
         "15:15",
         "18:15",
+        "20:30",
         "21:15"
       ],
       "venue": "Caddebostan CKM Sineması",
@@ -1891,6 +2045,106 @@
       ],
       "note": "Session times listed; ticket price and seat availability not verified.",
       "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/2-aile-arasinda-202610161726187e5f15a5c9c342a88dc05da3bf2bb585.png"
+    },
+    {
+      "days": [
+        "2026-12-07"
+      ],
+      "title": "Zor Baba 4",
+      "kind": "film",
+      "time": "13:00",
+      "venue": "Caddebostan CKM Sineması",
+      "area": "Kadıköy",
+      "price": "price unavailable",
+      "url": "https://biletinial.com/tr-tr/sinema/zor-baba-4?cinemaBranchId=8773",
+      "availability": "listed",
+      "owned": false,
+      "formats": [
+        "Türkçe Altyazılı"
+      ],
+      "note": "Session times listed; ticket price and seat availability not verified.",
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/zor-baba-4-20261027158484cdf0649ed784224b95f3f3ec0826c01.png"
+    },
+    {
+      "days": [
+        "2026-12-07"
+      ],
+      "title": "İdeal Koca",
+      "kind": "film",
+      "time": "14:30, 16:45, 21:30",
+      "times": [
+        "14:30",
+        "16:45",
+        "21:30"
+      ],
+      "venue": "Caddebostan CKM Sineması",
+      "area": "Kadıköy",
+      "price": "price unavailable",
+      "url": "https://biletinial.com/tr-tr/sinema/ideal-koca?cinemaBranchId=8773",
+      "availability": "listed",
+      "owned": false,
+      "formats": [
+        "Türkçe Altyazılı"
+      ],
+      "note": "Session times listed; ticket price and seat availability not verified.",
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ideal-koca-202610301753604dadc4954ef4690b6916830fc4c11e8.png"
+    },
+    {
+      "days": [
+        "2026-12-07"
+      ],
+      "title": "Vahşi At Dokuz",
+      "kind": "film",
+      "time": "15:00",
+      "venue": "Caddebostan CKM Sineması",
+      "area": "Kadıköy",
+      "price": "price unavailable",
+      "url": "https://biletinial.com/tr-tr/sinema/vahsi-at-dokuz?cinemaBranchId=8773",
+      "availability": "listed",
+      "owned": false,
+      "formats": [
+        "Türkçe Altyazılı"
+      ],
+      "note": "Session times listed; ticket price and seat availability not verified.",
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/vahsi-at-dokuz-20261027168172e3415de25694f498e0f44c5d99c8f05.png"
+    },
+    {
+      "days": [
+        "2026-12-07"
+      ],
+      "title": "Ben, Rocky",
+      "kind": "film",
+      "time": "17:15",
+      "venue": "Caddebostan CKM Sineması",
+      "area": "Kadıköy",
+      "price": "price unavailable",
+      "url": "https://biletinial.com/tr-tr/sinema/ben-rocky?cinemaBranchId=8773",
+      "availability": "listed",
+      "owned": false,
+      "formats": [
+        "Türkçe Altyazılı"
+      ],
+      "note": "Session times listed; ticket price and seat availability not verified.",
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ben-rocky-20261191116216fd6e5db97684b6bae36b2290e1c5012.png"
+    },
+    {
+      "days": [
+        "2026-12-07"
+      ],
+      "title": "Bir Arada Yalnız",
+      "kind": "film",
+      "time": "19:00",
+      "venue": "Caddebostan CKM Sineması",
+      "area": "Kadıköy",
+      "price": "price unavailable",
+      "url": "https://biletinial.com/tr-tr/sinema/bir-arada-yalniz?cinemaBranchId=8773",
+      "availability": "listed",
+      "owned": false,
+      "formats": [
+        "Türkçe"
+      ],
+      "note": "Session times listed; ticket price and seat availability not verified.",
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/bir-arada-yalniz-20261117171789841902a992c4552b126f9d63d61f4d4.jpg"
     },
     {
       "title": "Olağanüstü Bir Gece",
@@ -1909,16 +2163,77 @@
       "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/olaganustu-bir-gece-202651619482554a3b287ac9f4476abd2dae6becab8ee.jpg"
     },
     {
+      "title": "Özel Bir Rica",
+      "days": [
+        "2026-12-07"
+      ],
+      "kind": "theatre",
+      "time": "20:30",
+      "venue": "Kadıköy Eğitim Sahnesi",
+      "area": "Kadıköy",
+      "price": "1.148 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/ozel-bir-rica/18730260",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/ozel-bir-rica",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ozel-bir-rica-20269301314258603391089d7481da6570cae6e64db78.jpg"
+    },
+    {
+      "days": [
+        "2026-12-08"
+      ],
+      "title": "Bir Arada Yalnız",
+      "kind": "film",
+      "time": "12:00",
+      "venue": "Caddebostan CKM Sineması",
+      "area": "Kadıköy",
+      "price": "price unavailable",
+      "url": "https://biletinial.com/tr-tr/sinema/bir-arada-yalniz?cinemaBranchId=8773",
+      "availability": "listed",
+      "owned": false,
+      "formats": [
+        "Türkçe"
+      ],
+      "note": "Session times listed; ticket price and seat availability not verified.",
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/bir-arada-yalniz-20261117171789841902a992c4552b126f9d63d61f4d4.jpg"
+    },
+    {
+      "days": [
+        "2026-12-08"
+      ],
+      "title": "Artakalan",
+      "kind": "film",
+      "time": "12:00, 17:30, 20:30",
+      "times": [
+        "12:00",
+        "17:30",
+        "20:30"
+      ],
+      "venue": "Caddebostan CKM Sineması",
+      "area": "Kadıköy",
+      "price": "price unavailable",
+      "url": "https://biletinial.com/tr-tr/sinema/artakalan?cinemaBranchId=8773",
+      "availability": "listed",
+      "owned": false,
+      "formats": [
+        "Türkçe"
+      ],
+      "note": "Session times listed; ticket price and seat availability not verified.",
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/artakalan-202610201632115a0c703eef664920bd44f3d3ee8d20ac.png"
+    },
+    {
       "days": [
         "2026-12-08"
       ],
       "title": "2 Aile Arasında",
       "kind": "film",
-      "time": "12:30, 15:15, 18:15, 21:15",
+      "time": "12:30, 14:30, 15:15, 18:15, 20:30, 21:15",
       "times": [
         "12:30",
+        "14:30",
         "15:15",
         "18:15",
+        "20:30",
         "21:15"
       ],
       "venue": "Caddebostan CKM Sineması",
@@ -1932,6 +2247,106 @@
       ],
       "note": "Session times listed; ticket price and seat availability not verified.",
       "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/2-aile-arasinda-202610161726187e5f15a5c9c342a88dc05da3bf2bb585.png"
+    },
+    {
+      "days": [
+        "2026-12-08"
+      ],
+      "title": "Zor Baba 4",
+      "kind": "film",
+      "time": "13:00",
+      "venue": "Caddebostan CKM Sineması",
+      "area": "Kadıköy",
+      "price": "price unavailable",
+      "url": "https://biletinial.com/tr-tr/sinema/zor-baba-4?cinemaBranchId=8773",
+      "availability": "listed",
+      "owned": false,
+      "formats": [
+        "Türkçe Altyazılı"
+      ],
+      "note": "Session times listed; ticket price and seat availability not verified.",
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/zor-baba-4-20261027158484cdf0649ed784224b95f3f3ec0826c01.png"
+    },
+    {
+      "days": [
+        "2026-12-08"
+      ],
+      "title": "İdeal Koca",
+      "kind": "film",
+      "time": "14:30, 16:45, 21:30",
+      "times": [
+        "14:30",
+        "16:45",
+        "21:30"
+      ],
+      "venue": "Caddebostan CKM Sineması",
+      "area": "Kadıköy",
+      "price": "price unavailable",
+      "url": "https://biletinial.com/tr-tr/sinema/ideal-koca?cinemaBranchId=8773",
+      "availability": "listed",
+      "owned": false,
+      "formats": [
+        "Türkçe Altyazılı"
+      ],
+      "note": "Session times listed; ticket price and seat availability not verified.",
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ideal-koca-202610301753604dadc4954ef4690b6916830fc4c11e8.png"
+    },
+    {
+      "days": [
+        "2026-12-08"
+      ],
+      "title": "Vahşi At Dokuz",
+      "kind": "film",
+      "time": "15:00",
+      "venue": "Caddebostan CKM Sineması",
+      "area": "Kadıköy",
+      "price": "price unavailable",
+      "url": "https://biletinial.com/tr-tr/sinema/vahsi-at-dokuz?cinemaBranchId=8773",
+      "availability": "listed",
+      "owned": false,
+      "formats": [
+        "Türkçe Altyazılı"
+      ],
+      "note": "Session times listed; ticket price and seat availability not verified.",
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/vahsi-at-dokuz-20261027168172e3415de25694f498e0f44c5d99c8f05.png"
+    },
+    {
+      "days": [
+        "2026-12-08"
+      ],
+      "title": "Ben, Rocky",
+      "kind": "film",
+      "time": "17:15",
+      "venue": "Caddebostan CKM Sineması",
+      "area": "Kadıköy",
+      "price": "price unavailable",
+      "url": "https://biletinial.com/tr-tr/sinema/ben-rocky?cinemaBranchId=8773",
+      "availability": "listed",
+      "owned": false,
+      "formats": [
+        "Türkçe Altyazılı"
+      ],
+      "note": "Session times listed; ticket price and seat availability not verified.",
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ben-rocky-20261191116216fd6e5db97684b6bae36b2290e1c5012.png"
+    },
+    {
+      "days": [
+        "2026-12-08"
+      ],
+      "title": "Karanlıkta Islık Çalanlar",
+      "kind": "film",
+      "time": "19:00",
+      "venue": "Caddebostan CKM Sineması",
+      "area": "Kadıköy",
+      "price": "price unavailable",
+      "url": "https://biletinial.com/tr-tr/sinema/karanlikta-islik-calanlar?cinemaBranchId=8773",
+      "availability": "listed",
+      "owned": false,
+      "formats": [
+        "Türkçe"
+      ],
+      "note": "Session times listed; ticket price and seat availability not verified.",
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/karanlikta-islik-calanlar-2026113011316e902ecf6b8f6404eb054eed901af46a7.png"
     },
     {
       "title": "52 Hertz",
@@ -1971,11 +2386,267 @@
       ],
       "title": "2 Aile Arasında",
       "kind": "film",
-      "time": "12:30, 15:15, 18:15, 21:15",
+      "time": "11:30, 12:30, 14:30, 15:15, 17:30, 18:15, 20:30, 21:15",
+      "times": [
+        "11:30",
+        "12:30",
+        "14:30",
+        "15:15",
+        "17:30",
+        "18:15",
+        "20:30",
+        "21:15"
+      ],
+      "venue": "Caddebostan CKM Sineması",
+      "area": "Kadıköy",
+      "price": "price unavailable",
+      "url": "https://biletinial.com/tr-tr/sinema/2-aile-arasinda?cinemaBranchId=8773",
+      "availability": "listed",
+      "owned": false,
+      "formats": [
+        "Türkçe"
+      ],
+      "note": "Session times listed; ticket price and seat availability not verified.",
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/2-aile-arasinda-202610161726187e5f15a5c9c342a88dc05da3bf2bb585.png"
+    },
+    {
+      "days": [
+        "2026-12-09"
+      ],
+      "title": "Karanlıkta Islık Çalanlar",
+      "kind": "film",
+      "time": "12:00",
+      "venue": "Caddebostan CKM Sineması",
+      "area": "Kadıköy",
+      "price": "price unavailable",
+      "url": "https://biletinial.com/tr-tr/sinema/karanlikta-islik-calanlar?cinemaBranchId=8773",
+      "availability": "listed",
+      "owned": false,
+      "formats": [
+        "Türkçe"
+      ],
+      "note": "Session times listed; ticket price and seat availability not verified.",
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/karanlikta-islik-calanlar-2026113011316e902ecf6b8f6404eb054eed901af46a7.png"
+    },
+    {
+      "days": [
+        "2026-12-09"
+      ],
+      "title": "Zor Baba 4",
+      "kind": "film",
+      "time": "13:00",
+      "venue": "Caddebostan CKM Sineması",
+      "area": "Kadıköy",
+      "price": "price unavailable",
+      "url": "https://biletinial.com/tr-tr/sinema/zor-baba-4?cinemaBranchId=8773",
+      "availability": "listed",
+      "owned": false,
+      "formats": [
+        "Türkçe Altyazılı"
+      ],
+      "note": "Session times listed; ticket price and seat availability not verified.",
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/zor-baba-4-20261027158484cdf0649ed784224b95f3f3ec0826c01.png"
+    },
+    {
+      "days": [
+        "2026-12-09"
+      ],
+      "title": "İdeal Koca",
+      "kind": "film",
+      "time": "14:30, 16:45, 21:30",
+      "times": [
+        "14:30",
+        "16:45",
+        "21:30"
+      ],
+      "venue": "Caddebostan CKM Sineması",
+      "area": "Kadıköy",
+      "price": "price unavailable",
+      "url": "https://biletinial.com/tr-tr/sinema/ideal-koca?cinemaBranchId=8773",
+      "availability": "listed",
+      "owned": false,
+      "formats": [
+        "Türkçe Altyazılı"
+      ],
+      "note": "Session times listed; ticket price and seat availability not verified.",
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ideal-koca-202610301753604dadc4954ef4690b6916830fc4c11e8.png"
+    },
+    {
+      "days": [
+        "2026-12-09"
+      ],
+      "title": "Vahşi At Dokuz",
+      "kind": "film",
+      "time": "15:00",
+      "venue": "Caddebostan CKM Sineması",
+      "area": "Kadıköy",
+      "price": "price unavailable",
+      "url": "https://biletinial.com/tr-tr/sinema/vahsi-at-dokuz?cinemaBranchId=8773",
+      "availability": "listed",
+      "owned": false,
+      "formats": [
+        "Türkçe Altyazılı"
+      ],
+      "note": "Session times listed; ticket price and seat availability not verified.",
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/vahsi-at-dokuz-20261027168172e3415de25694f498e0f44c5d99c8f05.png"
+    },
+    {
+      "days": [
+        "2026-12-09"
+      ],
+      "title": "Ben, Rocky",
+      "kind": "film",
+      "time": "17:15",
+      "venue": "Caddebostan CKM Sineması",
+      "area": "Kadıköy",
+      "price": "price unavailable",
+      "url": "https://biletinial.com/tr-tr/sinema/ben-rocky?cinemaBranchId=8773",
+      "availability": "listed",
+      "owned": false,
+      "formats": [
+        "Türkçe Altyazılı"
+      ],
+      "note": "Session times listed; ticket price and seat availability not verified.",
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ben-rocky-20261191116216fd6e5db97684b6bae36b2290e1c5012.png"
+    },
+    {
+      "days": [
+        "2026-12-09"
+      ],
+      "title": "Bir Arada Yalnız",
+      "kind": "film",
+      "time": "19:00",
+      "venue": "Caddebostan CKM Sineması",
+      "area": "Kadıköy",
+      "price": "price unavailable",
+      "url": "https://biletinial.com/tr-tr/sinema/bir-arada-yalniz?cinemaBranchId=8773",
+      "availability": "listed",
+      "owned": false,
+      "formats": [
+        "Türkçe"
+      ],
+      "note": "Session times listed; ticket price and seat availability not verified.",
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/bir-arada-yalniz-20261117171789841902a992c4552b126f9d63d61f4d4.jpg"
+    },
+    {
+      "title": "Babamı Kim Öldürdü",
+      "days": [
+        "2026-12-09"
+      ],
+      "kind": "theatre",
+      "time": "20:30",
+      "venue": "Moda Sahnesi Büyük Salon",
+      "area": "Kadıköy",
+      "price": "720 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/babami-kim-oldurdu-tyndn/18863516",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/babami-kim-oldurdu-tyndn",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/babami-kim-oldurdu-2023218162015.jpeg"
+    },
+    {
+      "title": "Nilgün Belgün Aşk ve Komedi",
+      "days": [
+        "2026-12-09"
+      ],
+      "kind": "theatre",
+      "time": "20:30",
+      "venue": "Kadıköy Eğitim Sahnesi",
+      "area": "Kadıköy",
+      "price": "1.370 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/nilgun-belgun-ask-ve-komedi-epizot-tytr/18807524",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/nilgun-belgun-ask-ve-komedi-epizot-tytr",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/nilgun-belgun-ask-ve-komedi-20251028134536a0b7d0eb33344f1fa661f851ad5d6fd3.jpg"
+    },
+    {
+      "title": "Zengin Mutfağı",
+      "days": [
+        "2026-12-09"
+      ],
+      "kind": "theatre",
+      "time": "20:30",
+      "venue": "Bostancı Gösteri Merkezi",
+      "area": "Bostancı/Kadıköy",
+      "price": "2.000 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/zengin-mutfagi/18918364",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/zengin-mutfagi",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/zengin-mutfagi-2021123011125.jpg"
+    },
+    {
+      "title": "Berk Karan Stand Up",
+      "days": [
+        "2026-12-09"
+      ],
+      "kind": "stand-up",
+      "time": "21:00",
+      "venue": "Paribu Art Ana Sahne",
+      "area": "Hasanpaşa/Kadıköy",
+      "price": "1.000 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/berk-karan-stand-up/18747534",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/berk-karan-stand-up",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/berk-karan-stand-up-20261015953520e6f06bb71ac4db4869a43b246a8a446.jpg"
+    },
+    {
+      "days": [
+        "2026-12-10"
+      ],
+      "title": "Bir Arada Yalnız",
+      "kind": "film",
+      "time": "12:00",
+      "venue": "Caddebostan CKM Sineması",
+      "area": "Kadıköy",
+      "price": "price unavailable",
+      "url": "https://biletinial.com/tr-tr/sinema/bir-arada-yalniz?cinemaBranchId=8773",
+      "availability": "listed",
+      "owned": false,
+      "formats": [
+        "Türkçe"
+      ],
+      "note": "Session times listed; ticket price and seat availability not verified.",
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/bir-arada-yalniz-20261117171789841902a992c4552b126f9d63d61f4d4.jpg"
+    },
+    {
+      "days": [
+        "2026-12-10"
+      ],
+      "title": "Artakalan",
+      "kind": "film",
+      "time": "12:00, 17:30",
+      "times": [
+        "12:00",
+        "17:30"
+      ],
+      "venue": "Caddebostan CKM Sineması",
+      "area": "Kadıköy",
+      "price": "price unavailable",
+      "url": "https://biletinial.com/tr-tr/sinema/artakalan?cinemaBranchId=8773",
+      "availability": "listed",
+      "owned": false,
+      "formats": [
+        "Türkçe"
+      ],
+      "note": "Session times listed; ticket price and seat availability not verified.",
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/artakalan-202610201632115a0c703eef664920bd44f3d3ee8d20ac.png"
+    },
+    {
+      "days": [
+        "2026-12-10"
+      ],
+      "title": "2 Aile Arasında",
+      "kind": "film",
+      "time": "12:30, 14:30, 15:15, 18:15, 20:30, 21:15",
       "times": [
         "12:30",
+        "14:30",
         "15:15",
         "18:15",
+        "20:30",
         "21:15"
       ],
       "venue": "Caddebostan CKM Sineması",
@@ -1994,26 +2665,149 @@
       "days": [
         "2026-12-10"
       ],
-      "title": "2 Aile Arasında",
+      "title": "Zor Baba 4",
       "kind": "film",
-      "time": "12:30, 15:15, 18:15, 21:15",
+      "time": "13:00",
+      "venue": "Caddebostan CKM Sineması",
+      "area": "Kadıköy",
+      "price": "price unavailable",
+      "url": "https://biletinial.com/tr-tr/sinema/zor-baba-4?cinemaBranchId=8773",
+      "availability": "listed",
+      "owned": false,
+      "formats": [
+        "Türkçe Altyazılı"
+      ],
+      "note": "Session times listed; ticket price and seat availability not verified.",
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/zor-baba-4-20261027158484cdf0649ed784224b95f3f3ec0826c01.png"
+    },
+    {
+      "days": [
+        "2026-12-10"
+      ],
+      "title": "İdeal Koca",
+      "kind": "film",
+      "time": "14:30, 16:45, 21:30",
       "times": [
-        "12:30",
-        "15:15",
-        "18:15",
-        "21:15"
+        "14:30",
+        "16:45",
+        "21:30"
       ],
       "venue": "Caddebostan CKM Sineması",
       "area": "Kadıköy",
       "price": "price unavailable",
-      "url": "https://biletinial.com/tr-tr/sinema/2-aile-arasinda?cinemaBranchId=8773",
+      "url": "https://biletinial.com/tr-tr/sinema/ideal-koca?cinemaBranchId=8773",
+      "availability": "listed",
+      "owned": false,
+      "formats": [
+        "Türkçe Altyazılı"
+      ],
+      "note": "Session times listed; ticket price and seat availability not verified.",
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ideal-koca-202610301753604dadc4954ef4690b6916830fc4c11e8.png"
+    },
+    {
+      "days": [
+        "2026-12-10"
+      ],
+      "title": "Vahşi At Dokuz",
+      "kind": "film",
+      "time": "15:00",
+      "venue": "Caddebostan CKM Sineması",
+      "area": "Kadıköy",
+      "price": "price unavailable",
+      "url": "https://biletinial.com/tr-tr/sinema/vahsi-at-dokuz?cinemaBranchId=8773",
+      "availability": "listed",
+      "owned": false,
+      "formats": [
+        "Türkçe Altyazılı"
+      ],
+      "note": "Session times listed; ticket price and seat availability not verified.",
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/vahsi-at-dokuz-20261027168172e3415de25694f498e0f44c5d99c8f05.png"
+    },
+    {
+      "days": [
+        "2026-12-10"
+      ],
+      "title": "Ben, Rocky",
+      "kind": "film",
+      "time": "17:15",
+      "venue": "Caddebostan CKM Sineması",
+      "area": "Kadıköy",
+      "price": "price unavailable",
+      "url": "https://biletinial.com/tr-tr/sinema/ben-rocky?cinemaBranchId=8773",
+      "availability": "listed",
+      "owned": false,
+      "formats": [
+        "Türkçe Altyazılı"
+      ],
+      "note": "Session times listed; ticket price and seat availability not verified.",
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ben-rocky-20261191116216fd6e5db97684b6bae36b2290e1c5012.png"
+    },
+    {
+      "title": "Uzun Mesafe Koşucusunun Yalnızlığı",
+      "days": [
+        "2026-12-10"
+      ],
+      "kind": "theatre",
+      "time": "18:30",
+      "venue": "Moda Sahnesi",
+      "area": "Kadıköy",
+      "price": "554 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/uzun-mesafe-kosucusunun-yalnizligi-bilet/18917934",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/uzun-mesafe-kosucusunun-yalnizligi-bilet",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/uzun-mesafe-kosucusunun-yalnizligi-2026428153722694224b1d0274664ba5be15108d10671.jpg"
+    },
+    {
+      "days": [
+        "2026-12-10"
+      ],
+      "title": "Karanlıkta Islık Çalanlar",
+      "kind": "film",
+      "time": "19:00",
+      "venue": "Caddebostan CKM Sineması",
+      "area": "Kadıköy",
+      "price": "price unavailable",
+      "url": "https://biletinial.com/tr-tr/sinema/karanlikta-islik-calanlar?cinemaBranchId=8773",
       "availability": "listed",
       "owned": false,
       "formats": [
         "Türkçe"
       ],
       "note": "Session times listed; ticket price and seat availability not verified.",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/2-aile-arasinda-202610161726187e5f15a5c9c342a88dc05da3bf2bb585.png"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/karanlikta-islik-calanlar-2026113011316e902ecf6b8f6404eb054eed901af46a7.png"
+    },
+    {
+      "title": "Ben Fidel",
+      "days": [
+        "2026-12-10"
+      ],
+      "kind": "theatre",
+      "time": "20:00",
+      "venue": "Caddebostan Kültür Merkezi A Salonu",
+      "area": "Kadıköy",
+      "price": "1.120 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/ben-fidel/18873831",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/ben-fidel",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ben-fidel-202652316315308c497048d0747e38d0f900291ca770b.jpeg"
+    },
+    {
+      "title": "Babamı Kim Öldürdü",
+      "days": [
+        "2026-12-10"
+      ],
+      "kind": "theatre",
+      "time": "20:30",
+      "venue": "Moda Sahnesi Büyük Salon",
+      "area": "Kadıköy",
+      "price": "720 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/babami-kim-oldurdu-tyndn/18863594",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/babami-kim-oldurdu-tyndn",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/babami-kim-oldurdu-2023218162015.jpeg"
     },
     {
       "days": [
@@ -2033,6 +2827,38 @@
       ],
       "note": "Session times listed; ticket price and seat availability not verified.",
       "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/boyali-kus-202028164946.jpg"
+    },
+    {
+      "title": "Miray Akovalıgil 'Ya Bende Bir Şey Yoksa?'",
+      "days": [
+        "2026-12-10"
+      ],
+      "kind": "theatre",
+      "time": "20:30",
+      "venue": "Kadıköy Eğitim Sahnesi",
+      "area": "Kadıköy",
+      "price": "800 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/miray-akovaligil-ya-bende-bir-sey-yoksa/18799236",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/miray-akovaligil-ya-bende-bir-sey-yoksa",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/miray-akovaligil-ya-bende-bir-sey-yoksa-2025728184330d1ce859857124781b4cdce2f6db556ad.png"
+    },
+    {
+      "title": "Profesyonel",
+      "days": [
+        "2026-12-10"
+      ],
+      "kind": "theatre",
+      "time": "20:30",
+      "venue": "Caddebostan Kültür Merkezi Büyük Salon",
+      "area": "Kadıköy",
+      "price": "3.002 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/profesyonel/18726350",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/profesyonel",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/profesyonel-tiyatro-oyunu-20269111349204c9ae71138ac4da0bad0c832ad71c8a8.jpg"
     },
     {
       "days": [
@@ -2060,6 +2886,69 @@
       "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/2-aile-arasinda-202610161726187e5f15a5c9c342a88dc05da3bf2bb585.png"
     },
     {
+      "title": "Bulaşıkçılar",
+      "days": [
+        "2026-12-11"
+      ],
+      "kind": "theatre",
+      "time": "20:30",
+      "venue": "Caddebostan Kültür Merkezi Büyük Salon",
+      "area": "Kadıköy",
+      "price": "1.800 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/bulasikcilar/18845698",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/bulasikcilar",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/bulasikcilar-20261141041755ee9ca384dd4bc6bcc18963480e7d3c.jpg"
+    },
+    {
+      "days": [
+        "2026-12-11"
+      ],
+      "title": "Dekalog",
+      "kind": "film",
+      "time": "20:30",
+      "venue": "Kadıköy Sineması",
+      "area": "Kadıköy",
+      "price": "314,99 ₺",
+      "url": "https://biletinial.com/tr-tr/etkinlik/dekalog?cinemaBranchId=5603",
+      "availability": "available",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/dekalog-78-202610231017274b4a3a32f1c74befb89e00d4aaa69a26.png"
+    },
+    {
+      "title": "Kayahan’ı Beklerken",
+      "days": [
+        "2026-12-11"
+      ],
+      "kind": "theatre",
+      "time": "20:30",
+      "venue": "Bostancı Gösteri Merkezi",
+      "area": "Bostancı/Kadıköy",
+      "price": "800 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/kayahan-muzikali-odalarda-isiksizim/18692847",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/kayahan-muzikali-odalarda-isiksizim",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/kayahan-muzikali-odalarda-isiksizim-202611161536522cb5cc0b32fc4f318b903a473e8bac6c.jpg"
+    },
+    {
+      "title": "Şirreti Evcilleştirmek",
+      "days": [
+        "2026-12-11"
+      ],
+      "kind": "theatre",
+      "time": "20:30",
+      "venue": "Moda Sahnesi",
+      "area": "Kadıköy",
+      "price": "720 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/sirreti-evcillestirmek/18897836",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/sirreti-evcillestirmek",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/sirreti-evcillestirmek-2023213105528.png"
+    },
+    {
       "days": [
         "2026-12-12"
       ],
@@ -2083,6 +2972,184 @@
       ],
       "note": "Session times listed; ticket price and seat availability not verified.",
       "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/2-aile-arasinda-202610161726187e5f15a5c9c342a88dc05da3bf2bb585.png"
+    },
+    {
+      "title": "3D Hologram Sirki",
+      "days": [
+        "2026-12-12"
+      ],
+      "kind": "theatre",
+      "time": "13:00",
+      "venue": "Kadıköy Eğitim Sahnesi",
+      "area": "Kadıköy",
+      "price": "550 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/3d-hologram-sirki/18811009",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/3d-hologram-sirki",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/3d-hologram-sirki-202595211759369f0719102f4d12979794c377897bb4.png"
+    },
+    {
+      "title": "Dağa Küsen Tavşan",
+      "days": [
+        "2026-12-12"
+      ],
+      "kind": "theatre",
+      "time": "13:00",
+      "venue": "Moda Sahnesi",
+      "area": "Kadıköy",
+      "price": "776 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/daga-kusen-tavsan/18797703",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/daga-kusen-tavsan",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/daga-kusen-tavsan-20261026144352ffa971d800c0498dbc14ab379d2f08fc.jpg"
+    },
+    {
+      "days": [
+        "2026-12-12"
+      ],
+      "title": "Delilik: Aklın Sınırlarında Sinema",
+      "kind": "film",
+      "time": "14:00",
+      "venue": "Kadıköy Sineması",
+      "area": "Kadıköy",
+      "price": "1.019 ₺",
+      "url": "https://biletinial.com/tr-tr/etkinlik/delilik-aklin-sinirlarinda-sinema?cinemaBranchId=5603",
+      "availability": "available",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/delilik-aklin-sinirlarinda-sinema-202611241637537481751018ce42ba840e9dcb3bd78f51.jpg"
+    },
+    {
+      "title": "3D Hologram Sirki",
+      "days": [
+        "2026-12-12"
+      ],
+      "kind": "theatre",
+      "time": "15:00",
+      "venue": "Kadıköy Eğitim Sahnesi",
+      "area": "Kadıköy",
+      "price": "550 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/3d-hologram-sirki/18811018",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/3d-hologram-sirki",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/3d-hologram-sirki-202595211759369f0719102f4d12979794c377897bb4.png"
+    },
+    {
+      "title": "Şirreti Evcilleştirmek",
+      "days": [
+        "2026-12-12"
+      ],
+      "kind": "theatre",
+      "time": "16:00",
+      "venue": "Moda Sahnesi",
+      "area": "Kadıköy",
+      "price": "720 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/sirreti-evcillestirmek/18897837",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/sirreti-evcillestirmek",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/sirreti-evcillestirmek-2023213105528.png"
+    },
+    {
+      "days": [
+        "2026-12-12"
+      ],
+      "title": "Dekalog",
+      "kind": "film",
+      "time": "18:00, 20:30",
+      "times": [
+        "18:00",
+        "20:30"
+      ],
+      "venue": "Kadıköy Sineması",
+      "area": "Kadıköy",
+      "price": "314,99 ₺",
+      "url": "https://biletinial.com/tr-tr/etkinlik/dekalog?cinemaBranchId=5603",
+      "availability": "available",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/dekalog-78-202610231017274b4a3a32f1c74befb89e00d4aaa69a26.png"
+    },
+    {
+      "title": "Özlem Kosif - Hayatım Yanlış Anlama",
+      "days": [
+        "2026-12-12"
+      ],
+      "kind": "theatre",
+      "time": "20:00",
+      "venue": "Kadıköy Eğitim Sahnesi",
+      "area": "Kadıköy",
+      "price": "750 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/ozlem-kosif-hayatim-yanlis-anlama/18874318",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/ozlem-kosif-hayatim-yanlis-anlama",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ozlem-kosif-hayatim-yanlis-anlama-2026108171847705b0c4372b848b6be9fc2e5f69c4c85.jpg"
+    },
+    {
+      "title": "Zambomba Flamenca",
+      "days": [
+        "2026-12-12"
+      ],
+      "kind": "theatre",
+      "time": "20:00",
+      "venue": "Caddebostan Kültür Merkezi Büyük Salon",
+      "area": "Kadıköy",
+      "price": "950 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/zambomba-flamenca/18722853",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/zambomba-flamenca",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/zambomba-flamenca-2026109172880fcc41b5fdd543c6b63f94b5289d0106.jpg"
+    },
+    {
+      "title": "Geceyarısı Hayaleti",
+      "days": [
+        "2026-12-12"
+      ],
+      "kind": "theatre",
+      "time": "20:30",
+      "venue": "Tiyatro Akla Kara Kadıköy Sahnesi",
+      "area": "Kadıköy",
+      "price": "1.096 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/geceyarisi-hayaleti/18957381",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/geceyarisi-hayaleti",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/geceyarisi-hayaleti-20261027225546c292a119b48485d8f6084ff47e622c3.jpg"
+    },
+    {
+      "title": "Şirreti Evcilleştirmek",
+      "days": [
+        "2026-12-12"
+      ],
+      "kind": "theatre",
+      "time": "20:30",
+      "venue": "Moda Sahnesi",
+      "area": "Kadıköy",
+      "price": "720 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/sirreti-evcillestirmek/18897838",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/sirreti-evcillestirmek",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/sirreti-evcillestirmek-2023213105528.png"
+    },
+    {
+      "title": "Bir Sesin Peşinde",
+      "days": [
+        "2026-12-13"
+      ],
+      "kind": "theatre",
+      "time": "12:00",
+      "venue": "Kadıköy Eğitim Sahnesi",
+      "area": "Kadıköy",
+      "price": "542 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/kucuk-seyler-bir-sesin-pesinde/18557587",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/kucuk-seyler-bir-sesin-pesinde",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/bir-sesin-pesinde-202610113572335006e08262b4f7c8285683b81b68a57.jpg"
     },
     {
       "days": [
@@ -2110,6 +3177,169 @@
       "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/2-aile-arasinda-202610161726187e5f15a5c9c342a88dc05da3bf2bb585.png"
     },
     {
+      "title": "Konuşan Resim",
+      "days": [
+        "2026-12-13"
+      ],
+      "kind": "theatre",
+      "time": "13:00",
+      "venue": "Moda Sahnesi",
+      "area": "Kadıköy",
+      "price": "776 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/konusan-resim/18794932",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/konusan-resim",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/konusan-resim-20261024144139092e2b2d50a4641ac6e4d03ea239ccb.jpg"
+    },
+    {
+      "title": "Bir Sesin Peşinde",
+      "days": [
+        "2026-12-13"
+      ],
+      "kind": "theatre",
+      "time": "14:00",
+      "venue": "Kadıköy Eğitim Sahnesi",
+      "area": "Kadıköy",
+      "price": "542 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/kucuk-seyler-bir-sesin-pesinde/18557590",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/kucuk-seyler-bir-sesin-pesinde",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/bir-sesin-pesinde-202610113572335006e08262b4f7c8285683b81b68a57.jpg"
+    },
+    {
+      "title": "Mars'a Yolculuk",
+      "days": [
+        "2026-12-13"
+      ],
+      "kind": "theatre",
+      "time": "14:00",
+      "venue": "Caddebostan Kültür Merkezi A Salonu",
+      "area": "Kadıköy",
+      "price": "840 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/marsa-yolculuk-tiyatro-oyunu/18759176",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/marsa-yolculuk-tiyatro-oyunu",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/marsa-yolculuk-20261016161224ae0fec2acc6647e7ba9920e70f8029e7.jpg"
+    },
+    {
+      "title": "Timecraft Çocuk Tiyatro Oyunu",
+      "days": [
+        "2026-12-13"
+      ],
+      "kind": "theatre",
+      "time": "14:00",
+      "venue": "Caddebostan Kültür Merkezi Büyük Salon",
+      "area": "Kadıköy",
+      "price": "554 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/timecraft-cocuk-tiyatro-oyunu/18727535",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/timecraft-cocuk-tiyatro-oyunu",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/timecraft-cocuk-tiyatro-oyunu-202638121034cd828f664f18451c8ee1798628f1cdd4.jpg"
+    },
+    {
+      "title": "Şirreti Evcilleştirmek",
+      "days": [
+        "2026-12-13"
+      ],
+      "kind": "theatre",
+      "time": "16:00",
+      "venue": "Moda Sahnesi",
+      "area": "Kadıköy",
+      "price": "720 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/sirreti-evcillestirmek/18897839",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/sirreti-evcillestirmek",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/sirreti-evcillestirmek-2023213105528.png"
+    },
+    {
+      "title": "Geceyarısı Hayaleti",
+      "days": [
+        "2026-12-13"
+      ],
+      "kind": "theatre",
+      "time": "17:00",
+      "venue": "Tiyatro Akla Kara Kadıköy Sahnesi",
+      "area": "Kadıköy",
+      "price": "1.096 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/geceyarisi-hayaleti/18880956",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/geceyarisi-hayaleti",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/geceyarisi-hayaleti-20261027225546c292a119b48485d8f6084ff47e622c3.jpg"
+    },
+    {
+      "days": [
+        "2026-12-13"
+      ],
+      "title": "Dekalog",
+      "kind": "film",
+      "time": "18:00, 20:30",
+      "times": [
+        "18:00",
+        "20:30"
+      ],
+      "venue": "Kadıköy Sineması",
+      "area": "Kadıköy",
+      "price": "314,99 ₺",
+      "url": "https://biletinial.com/tr-tr/etkinlik/dekalog?cinemaBranchId=5603",
+      "availability": "available",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/dekalog-78-202610231017274b4a3a32f1c74befb89e00d4aaa69a26.png"
+    },
+    {
+      "title": "Aşk Hikayen Düşmüş",
+      "days": [
+        "2026-12-13"
+      ],
+      "kind": "theatre",
+      "time": "20:30",
+      "venue": "Kadıköy Eğitim Sahnesi",
+      "area": "Kadıköy",
+      "price": "1.096 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/ask-hikayen-dusmus/18795719",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/ask-hikayen-dusmus",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ask-hikayen-dusmus-20221228185351.jpg"
+    },
+    {
+      "title": "Özgür Turhan - Yepyenisi",
+      "days": [
+        "2026-12-13"
+      ],
+      "kind": "theatre",
+      "time": "20:30",
+      "venue": "Caddebostan Kültür Merkezi Büyük Salon",
+      "area": "Kadıköy",
+      "price": "1.120 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/ozgur-turhan-yepyenisi/18759477",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/ozgur-turhan-yepyenisi",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ozgur-turhan-yepyenisi-2026130175056babb6b85a98147238ce997fcc8092e0f.jpg"
+    },
+    {
+      "title": "Pınar Fidan Stand Up",
+      "days": [
+        "2026-12-13"
+      ],
+      "kind": "stand-up",
+      "time": "20:30",
+      "venue": "Moda Sahnesi",
+      "area": "Kadıköy",
+      "price": "1.108 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/pinar-fidan-stand-up-modasahne/18877385",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/pinar-fidan-stand-up-modasahne",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/pinar-fidan-stand-up-20253617267070cd7b86b214139ac1a41c0d33f486e.jpg"
+    },
+    {
       "days": [
         "2026-12-14"
       ],
@@ -2133,6 +3363,54 @@
       ],
       "note": "Session times listed; ticket price and seat availability not verified.",
       "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/2-aile-arasinda-202610161726187e5f15a5c9c342a88dc05da3bf2bb585.png"
+    },
+    {
+      "title": "DIKŞIN: Büyük Şans",
+      "days": [
+        "2026-12-14"
+      ],
+      "kind": "theatre",
+      "time": "20:30",
+      "venue": "Moda Sahnesi",
+      "area": "Kadıköy",
+      "price": "942 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/diksin-buyuk-sans/18929239",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/diksin-buyuk-sans",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/diksin-buyuk-sans-202498101341861bfccbb7c7484ebb67536d75d15efc.jpg"
+    },
+    {
+      "title": "Eşyanın Tabiatı",
+      "days": [
+        "2026-12-14"
+      ],
+      "kind": "theatre",
+      "time": "20:30",
+      "venue": "Caddebostan Kültür Merkezi Büyük Salon",
+      "area": "Kadıköy",
+      "price": "1.400 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/esyanin-tabiati/18843724",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/esyanin-tabiati",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/esyanin-tabiati-202510210135916acb8c53ba488689a81fba566cb765.jpg"
+    },
+    {
+      "title": "Özel Hayatlar",
+      "days": [
+        "2026-12-14"
+      ],
+      "kind": "theatre",
+      "time": "20:30",
+      "venue": "Kadıköy Eğitim Sahnesi",
+      "area": "Kadıköy",
+      "price": "1.500 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/ozel-hayatlar/18771308",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/ozel-hayatlar",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ozel-hayatlar-2026113011235692efaab4014849fca9ef0c40108f4b7b.jpg"
     },
     {
       "days": [
@@ -2160,6 +3438,54 @@
       "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/2-aile-arasinda-202610161726187e5f15a5c9c342a88dc05da3bf2bb585.png"
     },
     {
+      "title": "Her Şeyden Önce Hiçbir Yerde",
+      "days": [
+        "2026-12-15"
+      ],
+      "kind": "theatre",
+      "time": "20:30",
+      "venue": "Caddebostan Kültür Merkezi A Salonu",
+      "area": "Kadıköy",
+      "price": "616 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/her-seyden-once-hicbir-yerde/18949832",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/her-seyden-once-hicbir-yerde",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/her-seyden-once-hicbir-yerde-2026918141813a5298da3ae824c4d89366c85d15b9b26.jpg"
+    },
+    {
+      "title": "Hizmetçiler",
+      "days": [
+        "2026-12-15"
+      ],
+      "kind": "theatre",
+      "time": "20:30",
+      "venue": "Moda Sahnesi",
+      "area": "Kadıköy",
+      "price": "720 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/hizmetciler/18873086",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/hizmetciler",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/hizmetciler-202542163235a68f95e8c0d4b28904ac177870d0f47.jpg"
+    },
+    {
+      "title": "Kuyucaklı Yusuf",
+      "days": [
+        "2026-12-15"
+      ],
+      "kind": "theatre",
+      "time": "20:30",
+      "venue": "Kadıköy Eğitim Sahnesi",
+      "area": "Kadıköy",
+      "price": "858 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/kuyucakli-yusuf-sirius/18870697",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/kuyucakli-yusuf-sirius",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/kuyucakli-yusuf-entropi-sirius-202691219112871448fc9ac454d3ca3f93f3e160f7907.jpg"
+    },
+    {
       "days": [
         "2026-12-16"
       ],
@@ -2185,6 +3511,70 @@
       "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/2-aile-arasinda-202610161726187e5f15a5c9c342a88dc05da3bf2bb585.png"
     },
     {
+      "title": "Elma Labrador Çimen",
+      "days": [
+        "2026-12-16"
+      ],
+      "kind": "theatre",
+      "time": "20:30",
+      "venue": "Paribu Art Ana Sahne",
+      "area": "Hasanpaşa/Kadıköy",
+      "price": "800 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/elma-labrador-cimen/18807426",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/elma-labrador-cimen",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/elma-labrador-cimen-202610131540375e6a9caf053646ab93a13d9e039767bc.jpg"
+    },
+    {
+      "title": "Macbeth",
+      "days": [
+        "2026-12-16"
+      ],
+      "kind": "theatre",
+      "time": "20:30",
+      "venue": "Moda Sahnesi",
+      "area": "Kadıköy",
+      "price": "720 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/macbeth-trajedi-tiyatro-oyunu/18872887",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/macbeth-trajedi-tiyatro-oyunu",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/macbeth-moda-sahnesi-202411410643d923fcd44fac4dc98898eb737709422e.jpg"
+    },
+    {
+      "title": "Pişman Olmazsın.com",
+      "days": [
+        "2026-12-16"
+      ],
+      "kind": "theatre",
+      "time": "20:30",
+      "venue": "Tiyatro Akla Kara Kadıköy Sahnesi",
+      "area": "Kadıköy",
+      "price": "1.096 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/pisman-olmazsincom/18982773",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/pisman-olmazsincom",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/pisman-olmazsincom-20261129111739b93d1e6c9e2d4addaf72d175e3a57465.jpeg"
+    },
+    {
+      "title": "Uçurtmanın Kuyruğu",
+      "days": [
+        "2026-12-16"
+      ],
+      "kind": "theatre",
+      "time": "20:30",
+      "venue": "Kadıköy Eğitim Sahnesi",
+      "area": "Kadıköy",
+      "price": "1.402 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/ucurtmanin-kuyrugu-tiyatro-oyunu/18811810",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/ucurtmanin-kuyrugu-tiyatro-oyunu",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ucurtmanin-kuyrugu-tiyatro-oyunu-20261011134227bf845dc27e1b4c138f741f1a6b370bae.png"
+    },
+    {
       "days": [
         "2026-12-17"
       ],
@@ -2210,6 +3600,70 @@
       "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/2-aile-arasinda-202610161726187e5f15a5c9c342a88dc05da3bf2bb585.png"
     },
     {
+      "title": "BlueScat",
+      "days": [
+        "2026-12-17"
+      ],
+      "kind": "theatre",
+      "time": "20:30",
+      "venue": "Moda Sahnesi Büyük Sahne",
+      "area": "Kadıköy",
+      "price": "665 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/bluescat/18756156",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/bluescat",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/bluescat-2026514917264a31e4b9100f4077b472e30d19106df8.jpg"
+    },
+    {
+      "title": "Geceyarısı Hayaleti",
+      "days": [
+        "2026-12-17"
+      ],
+      "kind": "theatre",
+      "time": "20:30",
+      "venue": "Tiyatro Akla Kara Kadıköy Sahnesi",
+      "area": "Kadıköy",
+      "price": "1.096 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/geceyarisi-hayaleti/18880962",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/geceyarisi-hayaleti",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/geceyarisi-hayaleti-20261027225546c292a119b48485d8f6084ff47e622c3.jpg"
+    },
+    {
+      "title": "Simyacı",
+      "days": [
+        "2026-12-17"
+      ],
+      "kind": "theatre",
+      "time": "20:30",
+      "venue": "Caddebostan Kültür Merkezi Büyük Salon",
+      "area": "Kadıköy",
+      "price": "643 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/simyaci/18797659",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/simyaci",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/simyaci-202699211135cf1a1ccc002b4ac08c5952014149af2d.jpg"
+    },
+    {
+      "title": "Kukla Kabare - Canlı Show",
+      "days": [
+        "2026-12-17"
+      ],
+      "kind": "theatre",
+      "time": "21:00",
+      "venue": "Paribu Art Ana Sahne",
+      "area": "Hasanpaşa/Kadıköy",
+      "price": "950 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/kukla-kabare-bilgi-deryasi-canli/18761138",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/kukla-kabare-bilgi-deryasi-canli",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/kukla-kabare-bilgi-deryasi-canli-20269141655501e6a814670cb4e3eb6070ab3edb382d3.jpg"
+    },
+    {
       "days": [
         "2026-12-17"
       ],
@@ -2227,74 +3681,401 @@
       ],
       "note": "Session times listed; ticket price and seat availability not verified.",
       "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ac-gozunu-20261119104754430e68c284824314b286263f1ca3e9ca.jpg"
+    },
+    {
+      "title": "Herkes Farklı Ölür",
+      "days": [
+        "2026-12-18"
+      ],
+      "kind": "theatre",
+      "time": "20:00",
+      "venue": "Caddebostan Kültür Merkezi A Salonu",
+      "area": "Kadıköy",
+      "price": "672 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/herkes-farkli-olur/18708642",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/herkes-farkli-olur",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/herkes-farkli-olur-2026120154136acef332df28142c2b8eb77312c344b5b.jpg"
+    },
+    {
+      "title": "Doğu Ekspresinde Cinayet",
+      "days": [
+        "2026-12-18"
+      ],
+      "kind": "theatre",
+      "time": "20:30",
+      "venue": "Caddebostan Kültür Merkezi Büyük Salon",
+      "area": "Kadıköy",
+      "price": "1.096 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/dogu-ekspresinde-cinayet-/18843109",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/dogu-ekspresinde-cinayet-",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/dogu-ekspresinde-cinayet-2026828173908ecb8a69230248f5a162a9303eaa8c14.jpg"
+    },
+    {
+      "title": "Kaç Baba Kaç",
+      "days": [
+        "2026-12-18"
+      ],
+      "kind": "theatre",
+      "time": "20:30",
+      "venue": "Kadıköy Eğitim Sahnesi",
+      "area": "Kadıköy",
+      "price": "1.261 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/kac-baba-kac-tiyatro-oyunu/18876761",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/kac-baba-kac-tiyatro-oyunu",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/kac-baba-kac-tiyatro-oyunu-2026928172033eaddd9889468416d8fa1a890a82a072a.jpg"
+    },
+    {
+      "title": "Date Night with Tuğrul Tülek",
+      "days": [
+        "2026-12-18"
+      ],
+      "kind": "concert",
+      "time": "21:00",
+      "venue": "Paribu ART Ana Sahne - A Planı",
+      "area": "Hasanpaşa/Kadıköy",
+      "price": "1.500 ₺",
+      "url": "https://biletinial.com/tr-tr/muzik/date-night-with-tugrul-tulek/18872083",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/muzik/date-night-with-tugrul-tulek",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/date-night-with-tugrul-tulek-2026116133334dfe66cd5f49743e08a12613106c80385.jpg"
+    },
+    {
+      "title": "Huhu ile Bilim Şov",
+      "days": [
+        "2026-12-19"
+      ],
+      "kind": "theatre",
+      "time": "13:00",
+      "venue": "Kadıköy Eğitim Sahnesi",
+      "area": "Kadıköy",
+      "price": "700 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/huhu-ile-bilim-sov/18470880",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/huhu-ile-bilim-sov",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/huhu-ile-bilim-sov-202552315145ca505990c0334e01b85b04f59672c252.jpg"
+    },
+    {
+      "title": "Huhu ile Bilim Şov",
+      "days": [
+        "2026-12-19"
+      ],
+      "kind": "theatre",
+      "time": "15:00",
+      "venue": "Kadıköy Eğitim Sahnesi",
+      "area": "Kadıköy",
+      "price": "700 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/huhu-ile-bilim-sov/18470881",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/huhu-ile-bilim-sov",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/huhu-ile-bilim-sov-202552315145ca505990c0334e01b85b04f59672c252.jpg"
+    },
+    {
+      "title": "Jingle Bells Yeni Yıl Müzikali",
+      "days": [
+        "2026-12-19"
+      ],
+      "kind": "theatre",
+      "time": "15:00",
+      "venue": "Caddebostan Kültür Merkezi",
+      "area": "Kadıköy",
+      "price": "767 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/jingle-bells-yeni-yil-muzikali/18889131",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/jingle-bells-yeni-yil-muzikali",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/jingle-bells-yeni-yil-muzikali-2025251530407639396c922f49d391b4783973e1c3e5.jpg"
+    },
+    {
+      "title": "Veda Baladı",
+      "days": [
+        "2026-12-19"
+      ],
+      "kind": "theatre",
+      "time": "18:30",
+      "venue": "Moda Sahnesi",
+      "area": "Kadıköy",
+      "price": "554 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/veda-baladi-tiyatro-oyunu/18794914",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/veda-baladi-tiyatro-oyunu",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/veda-baladi-tiyatro-oyunu-2025105192931e5be1949ccdf49c0bd264906341ab9b7.jpg"
+    },
+    {
+      "title": "Morkomedyen Stand Up",
+      "days": [
+        "2026-12-19"
+      ],
+      "kind": "stand-up",
+      "time": "20:00",
+      "venue": "Caddebostan Kültür Merkezi Büyük Salon",
+      "area": "Kadıköy",
+      "price": "1.299 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/morkomedyen/18781998",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/morkomedyen",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/morkomedyen-stand-up-2026515174733de703e5bfd064e94b182e81450b82a03.jpg"
+    },
+    {
+      "title": "Doğu Ekspresinde Cinayet",
+      "days": [
+        "2026-12-19"
+      ],
+      "kind": "theatre",
+      "time": "20:30",
+      "venue": "Tiyatro Akla Kara Kadıköy Sahnesi",
+      "area": "Kadıköy",
+      "price": "1.096 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/dogu-ekspresinde-cinayet-/18880913",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/dogu-ekspresinde-cinayet-",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/dogu-ekspresinde-cinayet-2026828173908ecb8a69230248f5a162a9303eaa8c14.jpg"
+    },
+    {
+      "title": "Meçhul Paşa",
+      "days": [
+        "2026-12-19"
+      ],
+      "kind": "theatre",
+      "time": "20:30",
+      "venue": "Kadıköy Eğitim Sahnesi",
+      "area": "Kadıköy",
+      "price": "986 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/mechul-pasa/18767473",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/mechul-pasa",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/b94518d8b24145bfb3b5c41420674c9d.jpg"
+    },
+    {
+      "title": "Ankara Echoes",
+      "days": [
+        "2026-12-19"
+      ],
+      "kind": "concert",
+      "time": "21:00",
+      "venue": "Paribu ART Ana Sahne - Ayakta",
+      "area": "Hasanpaşa/Kadıköy",
+      "price": "1.000 ₺",
+      "url": "https://biletinial.com/tr-tr/muzik/ankara-echoes-pm/18774531",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/muzik/ankara-echoes-pm",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ankara-echoes-pm-2026102113526d6e50686b0c44a14b051780ca18ab695.png"
+    },
+    {
+      "title": "Dört Yanımda Müzik – İnteraktif, Müzikli Aile Oyunu",
+      "days": [
+        "2026-12-20"
+      ],
+      "kind": "theatre",
+      "time": "13:00",
+      "venue": "Caddebostan Kültür Merkezi Salon A",
+      "area": "Kadıköy",
+      "price": "448 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/dort-yanimda-muzik/18950073",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/dort-yanimda-muzik",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/dort-yanimda-muzik-interaktif-muzikli-aile-oyunu-20261123164246845e978185b346aba4f89e8710dcd7c5.png"
+    },
+    {
+      "title": "Dört Yanımda Müzik – İnteraktif, Müzikli Aile Oyunu",
+      "days": [
+        "2026-12-20"
+      ],
+      "kind": "theatre",
+      "time": "15:00",
+      "venue": "Caddebostan Kültür Merkezi Salon A",
+      "area": "Kadıköy",
+      "price": "448 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/dort-yanimda-muzik/18950074",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/dort-yanimda-muzik",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/dort-yanimda-muzik-interaktif-muzikli-aile-oyunu-20261123164246845e978185b346aba4f89e8710dcd7c5.png"
+    },
+    {
+      "title": "Örtbas",
+      "days": [
+        "2026-12-20"
+      ],
+      "kind": "theatre",
+      "time": "16:00",
+      "venue": "Moda Sahnesi",
+      "area": "Kadıköy",
+      "price": "665 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/ortbas/18818791",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/ortbas",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ortbas-20261131794e21a75c779c949d781615ca1e0c57439.jpg"
+    },
+    {
+      "title": "Swans",
+      "days": [
+        "2026-12-20"
+      ],
+      "kind": "theatre",
+      "time": "16:00",
+      "venue": "Paribu Art Ana Sahne",
+      "area": "Hasanpaşa/Kadıköy",
+      "price": "799 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/swans/18797401",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/swans",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/swans-2026102614038b244eb4738e94d8c9652378f6c63de22.jpg"
+    },
+    {
+      "title": "Doğu Ekspresinde Cinayet",
+      "days": [
+        "2026-12-20"
+      ],
+      "kind": "theatre",
+      "time": "17:00",
+      "venue": "Tiyatro Akla Kara Kadıköy Sahnesi",
+      "area": "Kadıköy",
+      "price": "1.096 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/dogu-ekspresinde-cinayet-/18880914",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/dogu-ekspresinde-cinayet-",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/dogu-ekspresinde-cinayet-2026828173908ecb8a69230248f5a162a9303eaa8c14.jpg"
+    },
+    {
+      "title": "Sandalyeler",
+      "days": [
+        "2026-12-20"
+      ],
+      "kind": "theatre",
+      "time": "18:30",
+      "venue": "Moda Sahnesi",
+      "area": "Kadıköy",
+      "price": "554 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/sandalyeler-tiyatro-oyunu/18794919",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/sandalyeler-tiyatro-oyunu",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/sandalyeler-20268251133368cb307c6174d4e109d50836ef709d19b.png"
+    },
+    {
+      "title": "Örtbas",
+      "days": [
+        "2026-12-20"
+      ],
+      "kind": "theatre",
+      "time": "19:30",
+      "venue": "Moda Sahnesi",
+      "area": "Kadıköy",
+      "price": "665 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/ortbas/18818792",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/ortbas",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ortbas-20261131794e21a75c779c949d781615ca1e0c57439.jpg"
+    },
+    {
+      "title": "Düş Payı",
+      "days": [
+        "2026-12-20"
+      ],
+      "kind": "theatre",
+      "time": "20:30",
+      "venue": "Kadıköy Eğitim Sahnesi",
+      "area": "Kadıköy",
+      "price": "1.096 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/dus-payi/18869651",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/dus-payi",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/dus-payi-2026827218293b32e77d0ade4108a5ebbfe8d02bed85.png"
     }
   ],
   "cinemas": [],
-  "omitted_records": 0,
-  "research_note": "Biletinial preferred venues swept by scripts/istanbul-scrape.mjs on 2026-11-30. Regular cinema sessions are listed times; their price and seat availability are not verified. 40 records from other sources were carried over from the previous payload without re-checking. 5 source errors; affected records may be missing.",
+  "omitted_records": 12,
+  "research_note": "Biletinial preferred venues swept by scripts/istanbul-scrape.mjs on 2026-12-01. Regular cinema sessions are listed times; their price and seat availability are not verified. 1 records from other sources were carried over from the previous payload without re-checking. ",
   "sources": [
     {
       "provider": "Biletinial",
       "kind": "venue",
       "venue": "Moda Sahnesi",
       "url": "https://biletinial.com/tr-tr/tiyatro/istanbul-anadolu?loc=15880",
-      "checkedAt": "2026-11-30"
+      "checkedAt": "2026-12-01"
     },
     {
       "provider": "Biletinial",
       "kind": "venue",
       "venue": "Bostancı Gösteri Merkezi",
       "url": "https://biletinial.com/tr-tr/tiyatro/istanbul-anadolu?loc=17011",
-      "checkedAt": "2026-11-30"
+      "checkedAt": "2026-12-01"
     },
     {
       "provider": "Biletinial",
       "kind": "venue",
       "venue": "Tiyatro Akla Kara",
       "url": "https://biletinial.com/tr-tr/tiyatro/istanbul-anadolu?loc=15863",
-      "checkedAt": "2026-11-30"
+      "checkedAt": "2026-12-01"
     },
     {
       "provider": "Biletinial",
       "kind": "venue",
       "venue": "Caddebostan Kültür Merkezi",
       "url": "https://biletinial.com/tr-tr/tiyatro/istanbul-anadolu?loc=15738",
-      "checkedAt": "2026-11-30"
+      "checkedAt": "2026-12-01"
     },
     {
       "provider": "Biletinial",
       "kind": "venue",
       "venue": "Özgürlük Parkı",
       "url": "https://biletinial.com/tr-tr/tiyatro/istanbul-anadolu?loc=15866",
-      "checkedAt": "2026-11-30"
+      "checkedAt": "2026-12-01"
     },
     {
       "provider": "Biletinial",
       "kind": "venue",
       "venue": "Kadıköy Eğitim Sahnesi",
       "url": "https://biletinial.com/tr-tr/tiyatro/istanbul-anadolu?loc=18051",
-      "checkedAt": "2026-11-30"
+      "checkedAt": "2026-12-01"
     },
     {
       "provider": "Biletinial",
       "kind": "venue",
       "venue": "Kadıköy Sineması",
       "url": "https://biletinial.com/tr-tr/mekan/kadikoy-sinemasi",
-      "checkedAt": "2026-11-30"
+      "checkedAt": "2026-12-01"
     },
     {
       "provider": "Biletinial",
       "kind": "venue",
       "venue": "Caddebostan CKM Sineması",
       "url": "https://biletinial.com/tr-tr/mekan/caddebostan-ckm-sinemasi",
-      "checkedAt": "2026-11-30"
+      "checkedAt": "2026-12-01"
     },
     {
       "provider": "Biletinial",
       "kind": "venue",
       "venue": "İstanbul Yelken Kulübü Açık Hava Sineması",
       "url": "https://biletinial.com/tr-tr/mekan/istanbul-yelken-kulubu-acik-hava-sinemasi",
-      "checkedAt": "2026-11-30"
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "provider": "Biletinial",
+      "kind": "venue",
+      "venue": "Paribu Art",
+      "url": "https://biletinial.com/tr-tr/mekan/paribu-art",
+      "checkedAt": "2026-12-01"
     },
     {
       "provider": "Biletix",

@@ -1,5 +1,6 @@
 // Refreshes event-data.json from Biletinial for the rolling 20-day Istanbul
-// window: the preferred theatre venue tabs and the independent cinemas.
+// window: the preferred theatre venue tabs, the independent cinemas and
+// mixed-programme venues (Paribu Art).
 //
 // The daily Hermes job used to do this sweep by hand, page by page, and gave
 // up before finishing; this does the same sweep the same way every run.
@@ -40,7 +41,16 @@ const CINEMAS = [
   },
 ];
 
-const AREAS = { "bostancı gösteri merkezi": "Bostancı/Kadıköy" };
+// Mixed-programme venues swept from their /mekan page: every linked
+// production (theatre, music, events) whose sessions are at this venue. Stage
+// names vary per show ("Paribu Art Ana Sahne", "Paribu ART Ana Sahne - A
+// Planı"), and sub-venue hrefs extend the path, so both match on prefix.
+const MIXED_VENUES = [
+  { name: "Paribu Art", path: "/tr-tr/mekan/paribu-art", match: "paribu art", area: "Hasanpaşa/Kadıköy" },
+];
+const MIXED_KINDS = { tiyatro: "theatre", muzik: "concert", etkinlik: "event" };
+
+const AREAS ={ "bostancı gösteri merkezi": "Bostancı/Kadıköy" };
 
 // Sinan has turned these down; payload preferences can add more.
 const REJECTED = [
@@ -139,11 +149,14 @@ function pageImage(html) {
   return og ? og[1] : undefined;
 }
 
-// Production and event pages list every session as <div class="row" id="seans-N">.
+// Production and event pages list every session as <div class="row …" id="seans-N" …>.
+// Newer rows carry the full date in data-start; the visible text only has the
+// weekday, so the "10 Kasım Salı" parse is the fallback for older markup.
 function sessionRows(html) {
-  const starts = [...html.matchAll(/<div class="row" id="seans-(\d+)">/g)];
+  const starts = [...html.matchAll(/<div class="row[^"]*" id="seans-(\d+)"/g)];
   return starts.map((m, i) => {
     const block = html.slice(m.index, starts[i + 1]?.index ?? m.index + 20000);
+    const dataStart = block.match(/data-start="(\d{4}-\d{2}-\d{2})T(\d{2}:\d{2})/);
     const venueLink = block.match(/<div class="vl">[\s\S]*?<a href="([^"]*)"[^>]*>([\s\S]*?)<\/a>/);
     const price = block.match(/<div class="price">[\s\S]*?<b>([\s\S]*?)<\/b>/);
     const button = block.match(/<button[^>]*class="cta[^"]*"[^>]*>([\s\S]*?)<\/button>/);
@@ -152,8 +165,8 @@ function sessionRows(html) {
       !!buttonTag && /seanceSelect/.test(buttonTag[1]) && !/disabled/.test(buttonTag[0]) && lower(button?.[1]).includes("bilet");
     return {
       id: m[1],
-      day: turkishDay(clean(block.match(/<span class="d">([\s\S]*?)<\/span>/)?.[1])),
-      time: clean(block.match(/<span class="tm">([\s\S]*?)<\/span>/)?.[1]),
+      day: dataStart?.[1] || turkishDay(clean(block.match(/<span class="d">([\s\S]*?)<\/span>/)?.[1])),
+      time: clean(block.match(/<span class="tm">([\s\S]*?)<\/span>/)?.[1]) || dataStart?.[2] || "",
       venueHref: venueLink?.[1] || "",
       venue: clean(venueLink?.[2]),
       price: price ? clean(price[1]).replace(/\s*₺$/, " ₺") : undefined,
@@ -317,6 +330,68 @@ async function cinemaVenue(c) {
   });
 }
 
+async function mixedVenue(v) {
+  const report = { venue: v.name, productions: 0, sessions: 0, soldOut: 0 };
+  let rowsParsed = 0;
+  venueReports.push(report);
+  sources.push({ provider: "Biletinial", kind: "venue", venue: v.name, url: BASE + v.path, checkedAt: today });
+  const html = await get(v.path);
+  const links = new Map();
+  for (const m of html.matchAll(/href="\/tr-tr\/(tiyatro|muzik|etkinlik)\/([^"?\/]+)(?:\?[^"]*)?"/g))
+    links.set(`/tr-tr/${m[1]}/${m[2]}`, m[1]);
+  report.productions = links.size;
+  const events = [];
+  for (const [href, section] of links) {
+    const url = BASE + href;
+    try {
+      const page = await get(href);
+      const title = clean(page.match(/<h1[^>]*>([\s\S]*?)<\/h1>/)?.[1]) || href.split("/").pop();
+      const image = pageImage(page);
+      const kind = section === "tiyatro" && /stand ?up/i.test(title + " " + href) ? "stand-up" : MIXED_KINDS[section];
+      for (const row of sessionRows(page)) {
+        if (row.day && row.time) rowsParsed++;
+        if (!row.day || !inWindow(row.day)) continue;
+        if (!row.venueHref.startsWith(v.path) && !lower(row.venue).startsWith(v.match)) continue;
+        if (!row.buyable) {
+          report.soldOut++;
+          continue;
+        }
+        report.sessions++;
+        events.push({
+          title,
+          days: [row.day],
+          kind,
+          time: row.time,
+          venue: row.venue || v.name,
+          area: v.area,
+          price: row.price || "price unavailable",
+          url: `${url}/${row.id}`,
+          availability: "available",
+          source: url,
+          owned: false,
+          ...(image ? { image } : {}),
+        });
+      }
+    } catch (e) {
+      errors.push(`${v.name} · ${href}: ${e.message}`);
+    }
+  }
+  // Some shows list each ticket tier as its own session (Ground Zero: 625 ₺
+  // and 875 ₺ at the same 17:00); keep one card, the cheapest tier.
+  const amount = (p) => Number((p || "").replace(/[^\d,]/g, "").replace(",", ".")) || Infinity;
+  const best = new Map();
+  for (const e of events) {
+    const key = `${e.days[0]}|${e.time}|${e.title}|${lower(e.venue)}`;
+    if (!best.has(key) || amount(e.price) < amount(best.get(key).price)) best.set(key, e);
+  }
+  report.sessions = best.size;
+  if (links.size && !rowsParsed) {
+    errors.push(`${v.name}: ${links.size} productions listed but no sessions parsed; the page format may have changed`);
+    report.broken = true;
+  }
+  return [...best.values()];
+}
+
 // Records keyed by production/film, so a session's enrichment survives a new
 // session id. IMDb renames swap `title`, so the original lives in sourceTitle.
 const baseKey = (url) => (url || "").replace(/\/\d+(\?|$)/, "$1");
@@ -338,6 +413,14 @@ for (const c of CINEMAS) {
   } catch (e) {
     errors.push(`${c.name}: ${e.message}`);
     (venueReports.find((r) => r.venue === c.name) || {}).broken = true;
+  }
+}
+for (const v of MIXED_VENUES) {
+  try {
+    scraped.push(...(await mixedVenue(v)));
+  } catch (e) {
+    errors.push(`${v.name}: ${e.message}`);
+    (venueReports.find((r) => r.venue === v.name) || {}).broken = true;
   }
 }
 
@@ -365,7 +448,11 @@ for (const e of scraped) {
 const brokenVenues = venueReports.filter((r) => r.broken).map((r) => lower(r.venue));
 const scrapedVenue = (venue) => {
   const v = lower(venue);
-  return [...THEATRE_VENUES.map((t) => t.match), ...CINEMAS.map((c) => lower(c.name))].find((m) => v.startsWith(m));
+  return [
+    ...THEATRE_VENUES.map((t) => t.match),
+    ...CINEMAS.map((c) => lower(c.name)),
+    ...MIXED_VENUES.map((m) => m.match),
+  ].find((m) => v.startsWith(m));
 };
 const keys = new Set(scraped.map(sessionKey));
 const carried = [];
