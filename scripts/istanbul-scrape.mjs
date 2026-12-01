@@ -1,4 +1,4 @@
-// Refreshes event-data.json from Biletinial for the rolling 20-day Istanbul
+// Refreshes event-data.json from Biletinial for the rolling 30-day Istanbul
 // window: the preferred theatre venue tabs, the independent cinemas and
 // mixed-programme venues (Paribu Art).
 //
@@ -18,7 +18,7 @@ const BASE = "https://biletinial.com";
 const UA =
   "Mozilla/5.0 (X11; Linux aarch64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140 Safari/537.36";
 const DATA_FILE = path.join(process.cwd(), "event-data.json");
-const WINDOW_DAYS = 20;
+const WINDOW_DAYS = 30;
 
 // `match` is the venue-name prefix a session row must carry; a production
 // page lists its whole tour, and only the preferred venue's stops belong here.

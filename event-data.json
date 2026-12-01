@@ -4,7 +4,7 @@
   "lastUpdated": "2026-12-01",
   "range": {
     "start": "2026-12-01",
-    "end": "2026-12-20"
+    "end": "2026-12-30"
   },
   "preferences": {
     "owned_events_visible": true,
@@ -4001,6 +4001,697 @@
       "source": "https://biletinial.com/tr-tr/tiyatro/dus-payi",
       "owned": false,
       "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/dus-payi-2026827218293b32e77d0ade4108a5ebbfe8d02bed85.png"
+    },
+    {
+      "title": "Woyzeck",
+      "days": [
+        "2026-12-21"
+      ],
+      "kind": "theatre",
+      "time": "18:30",
+      "venue": "Moda Sahnesi",
+      "area": "Kadıköy",
+      "price": "831 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/woyzeck-tiyatro-oyunu/18877386",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/woyzeck-tiyatro-oyunu",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/woyzeck-tiyatro-oyunu-202692410305836a5062ee82348259305aac2a0707a9b.jpg"
+    },
+    {
+      "title": "Her Şey Biraz Yalan",
+      "days": [
+        "2026-12-21"
+      ],
+      "kind": "theatre",
+      "time": "20:30",
+      "venue": "Caddebostan Kültür Merkezi Büyük Salon",
+      "area": "Kadıköy",
+      "price": "1.400 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/her-sey-biraz-yalan/18917979",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/her-sey-biraz-yalan",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/her-sey-biraz-yalan-202610151341335a4129452afc4eacb3158f28d4bde59a.jpg"
+    },
+    {
+      "title": "Herkes Kocama Benziyor",
+      "days": [
+        "2026-12-21"
+      ],
+      "kind": "theatre",
+      "time": "20:30",
+      "venue": "Moda Sahnesi Büyük Salon",
+      "area": "Kadıköy",
+      "price": "942 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/herkes-kocama-benziyor/18876952",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/herkes-kocama-benziyor",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/herkes-kocama-benziyor-20261012152825432ae0f7b7944c2597c17a47ebb20ead.jpg"
+    },
+    {
+      "title": "Cantada Duo",
+      "days": [
+        "2026-12-21"
+      ],
+      "kind": "concert",
+      "time": "21:00",
+      "venue": "Paribu ART Ana Sahne - A Planı",
+      "area": "Hasanpaşa/Kadıköy",
+      "price": "1.500 ₺",
+      "url": "https://biletinial.com/tr-tr/muzik/cantada-duo/18872506",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/muzik/cantada-duo",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/cantada-duo-2026116143177f9c4a7628ab4edd8a2fe27a39ad71c7.jpg"
+    },
+    {
+      "title": "Kanlı Nigar Müzikali",
+      "days": [
+        "2026-12-22"
+      ],
+      "kind": "theatre",
+      "time": "20:00",
+      "venue": "Bostancı Gösteri Merkezi",
+      "area": "Bostancı/Kadıköy",
+      "price": "1.644 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/kanli-nigar-muzikali/18951720",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/kanli-nigar-muzikali",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/kanli-nigar-muzikali-2026102215941a037e989a7084381979fc2cf76270dcb.jpg"
+    },
+    {
+      "title": "Ali Congun - Adliye Çayı Stand Up",
+      "days": [
+        "2026-12-22"
+      ],
+      "kind": "stand-up",
+      "time": "20:30",
+      "venue": "Kadıköy Eğitim Sahnesi",
+      "area": "Kadıköy",
+      "price": "1.120 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/ali-congun-adliye-cayi-stand-up/18954134",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/ali-congun-adliye-cayi-stand-up",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ali-congun-adliye-cayi-stand-up-20261125165231a6af01ad87b64a7086a57fa88b573856.jpg"
+    },
+    {
+      "title": "Konken Partisi",
+      "days": [
+        "2026-12-22"
+      ],
+      "kind": "theatre",
+      "time": "20:30",
+      "venue": "Caddebostan Kültür Merkezi Büyük Salon",
+      "area": "Kadıköy",
+      "price": "1.084 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/konken-partisi/18783108",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/konken-partisi",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/konken-partisi-20251223174318630f035dbd444a9eac72dcee7a3a5fbb.jpg"
+    },
+    {
+      "title": "On İkinci Ev",
+      "days": [
+        "2026-12-23"
+      ],
+      "kind": "theatre",
+      "time": "18:00",
+      "venue": "Moda Sahnesi",
+      "area": "Kadıköy",
+      "price": "720 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/on-ikinci-ev/18963083",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/on-ikinci-ev",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/on-ikinci-ev-202321816542.jpg"
+    },
+    {
+      "title": "Anadolu Ateşi",
+      "days": [
+        "2026-12-23"
+      ],
+      "kind": "theatre",
+      "time": "20:30",
+      "venue": "Bostancı Gösteri Merkezi",
+      "area": "Bostancı/Kadıköy",
+      "price": "1.350 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/anadolu-atesi---/18831276",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/anadolu-atesi---",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/anadolu-atesi-2025328114736b73d28381c3547138dca3f91485d01b6.jpg"
+    },
+    {
+      "title": "Anlatanadam",
+      "days": [
+        "2026-12-23"
+      ],
+      "kind": "theatre",
+      "time": "20:30",
+      "venue": "Kadıköy Eğitim Sahnesi",
+      "area": "Kadıköy",
+      "price": "950 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/anlatanadam/18543892",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/anlatanadam",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/anlatanadam-20251211323171d78433c5ed04937b2283a1b69ff5275.jpg"
+    },
+    {
+      "title": "Baba",
+      "days": [
+        "2026-12-23"
+      ],
+      "kind": "theatre",
+      "time": "20:30",
+      "venue": "Caddebostan Kültür Merkezi Büyük Salon",
+      "area": "Kadıköy",
+      "price": "2.800 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/baba-oyunu/18877870",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/baba-oyunu",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/baba-aysa-202673014265680148d61d474689bae9163567373fee.jpg"
+    },
+    {
+      "title": "Seda Yüz Stand Up",
+      "days": [
+        "2026-12-23"
+      ],
+      "kind": "stand-up",
+      "time": "20:30",
+      "venue": "Moda Sahnesi Büyük Salon",
+      "area": "Kadıköy",
+      "price": "1.108 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/seda-yuz-stand-up-/18957785",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/seda-yuz-stand-up-",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/seda-yuz-stand-up-20241228153248309f96d1cae94bae9ebd34a5726748cb.jpg"
+    },
+    {
+      "title": "Sürüklenmiş",
+      "days": [
+        "2026-12-23"
+      ],
+      "kind": "theatre",
+      "time": "20:30",
+      "venue": "Paribu Art Ana Sahne",
+      "area": "Hasanpaşa/Kadıköy",
+      "price": "800 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/suruklenmis/18961804",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/suruklenmis",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/suruklenmis-20262201013255f464db597504bf3ad4cebb7c8623288.jpg"
+    },
+    {
+      "title": "Zeytinyağlı Yaprak Sarması",
+      "days": [
+        "2026-12-23"
+      ],
+      "kind": "theatre",
+      "time": "20:30",
+      "venue": "Caddebostan Kültür Merkezi B Salonu",
+      "area": "Kadıköy",
+      "price": "665 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/zeytinyagli-yaprak-sarmasi/18846642",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/zeytinyagli-yaprak-sarmasi",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/zeytinyagli-yaprak-sarmasi-202510519145a728252710204dca855a7ffe9c2af99f.jpg"
+    },
+    {
+      "title": "Baba",
+      "days": [
+        "2026-12-24"
+      ],
+      "kind": "theatre",
+      "time": "20:30",
+      "venue": "Caddebostan Kültür Merkezi Büyük Salon",
+      "area": "Kadıköy",
+      "price": "2.800 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/baba-oyunu/18877871",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/baba-oyunu",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/baba-aysa-202673014265680148d61d474689bae9163567373fee.jpg"
+    },
+    {
+      "title": "Othello",
+      "days": [
+        "2026-12-24"
+      ],
+      "kind": "theatre",
+      "time": "20:30",
+      "venue": "Moda Sahnesi",
+      "area": "Kadıköy",
+      "price": "720 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/othello-/18862818",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/othello-",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/othello-202495131465d1eb48411014420930f8465e7464672.jpg"
+    },
+    {
+      "days": [
+        "2026-12-24"
+      ],
+      "title": "The Outsiders",
+      "kind": "film",
+      "time": "21:30",
+      "venue": "Caddebostan CKM Sineması",
+      "area": "Kadıköy",
+      "price": "price unavailable",
+      "url": "https://biletinial.com/tr-tr/sinema/the-outsiders?cinemaBranchId=8773",
+      "availability": "listed",
+      "owned": false,
+      "formats": [
+        "Türkçe Altyazılı"
+      ],
+      "note": "Session times listed; ticket price and seat availability not verified.",
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/dislanmislar-2022620133027.jpeg"
+    },
+    {
+      "title": "Bir Aşk Hikayesi",
+      "days": [
+        "2026-12-25"
+      ],
+      "kind": "theatre",
+      "time": "20:30",
+      "venue": "Caddebostan Kültür Merkezi A Salonu",
+      "area": "Kadıköy",
+      "price": "448 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/bir-ask-hikayesi-/18911594",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/bir-ask-hikayesi-",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/bir-ask-hikayesi-2026251149571673b470a0234aaeb5e92fc2d73102f6.jpg"
+    },
+    {
+      "title": "Bir Kadının Kavgaları ve Dönüşümleri",
+      "days": [
+        "2026-12-25"
+      ],
+      "kind": "theatre",
+      "time": "20:30",
+      "venue": "Moda Sahnesi Büyük Salon",
+      "area": "Kadıköy",
+      "price": "720 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/bir-kadinin-kavgalari-ve-donusumleri/18952575",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/bir-kadinin-kavgalari-ve-donusumleri",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/bir-kadinin-kavgalari-ve-donusumleri-202510295836f19fc49b5b8546f28f9c5d252f0f7c05.jpg"
+    },
+    {
+      "title": "Evlilikte Ufak Tefek Cinayetler",
+      "days": [
+        "2026-12-25"
+      ],
+      "kind": "theatre",
+      "time": "20:30",
+      "venue": "Caddebostan Kültür Merkezi Büyük Salon",
+      "area": "Kadıköy",
+      "price": "1.400 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/evlilikte-ufak-tefek-cinayetler-aysa/18967846",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/evlilikte-ufak-tefek-cinayetler-aysa",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/evlilikte-ufak-tefek-cinayetler-aysa-202582815335bb8692fb95974464b9f68e0095f62f9e.jpg"
+    },
+    {
+      "title": "Teklif",
+      "days": [
+        "2026-12-25"
+      ],
+      "kind": "theatre",
+      "time": "20:30",
+      "venue": "Kadıköy Eğitim Sahnesi",
+      "area": "Kadıköy",
+      "price": "1.100 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/teklif/18923077",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/teklif",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/teklif-2026111813940a1ceabcc6b04fa49488c383599a2a0f.jpg"
+    },
+    {
+      "title": "Küçük Prens ve Arkadaşları",
+      "days": [
+        "2026-12-26"
+      ],
+      "kind": "theatre",
+      "time": "13:00",
+      "venue": "Caddebostan Kültür Merkezi A Salonu",
+      "area": "Kadıköy",
+      "price": "784 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/kucuk-prens-arkadaslari/18964117",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/kucuk-prens-arkadaslari",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/kucuk-prens-ve-arkadaslari-deniz-2025820927302ac9994e568a4696a79215885b4b85fd.jpeg"
+    },
+    {
+      "title": "Timecraft Çocuk Tiyatro Oyunu",
+      "days": [
+        "2026-12-26"
+      ],
+      "kind": "theatre",
+      "time": "13:00",
+      "venue": "Kadıköy Eğitim Sahnesi",
+      "area": "Kadıköy",
+      "price": "554 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/timecraft-cocuk-tiyatro-oyunu/18461177",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/timecraft-cocuk-tiyatro-oyunu",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/timecraft-cocuk-tiyatro-oyunu-202638121034cd828f664f18451c8ee1798628f1cdd4.jpg"
+    },
+    {
+      "title": "Küçük Prens ve Arkadaşları",
+      "days": [
+        "2026-12-26"
+      ],
+      "kind": "theatre",
+      "time": "15:00",
+      "venue": "Caddebostan Kültür Merkezi A Salonu",
+      "area": "Kadıköy",
+      "price": "784 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/kucuk-prens-arkadaslari/18964118",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/kucuk-prens-arkadaslari",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/kucuk-prens-ve-arkadaslari-deniz-2025820927302ac9994e568a4696a79215885b4b85fd.jpeg"
+    },
+    {
+      "title": "Timecraft Çocuk Tiyatro Oyunu",
+      "days": [
+        "2026-12-26"
+      ],
+      "kind": "theatre",
+      "time": "15:00",
+      "venue": "Kadıköy Eğitim Sahnesi",
+      "area": "Kadıköy",
+      "price": "554 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/timecraft-cocuk-tiyatro-oyunu/18461178",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/timecraft-cocuk-tiyatro-oyunu",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/timecraft-cocuk-tiyatro-oyunu-202638121034cd828f664f18451c8ee1798628f1cdd4.jpg"
+    },
+    {
+      "title": "Bir Kadının Kavgaları ve Dönüşümleri",
+      "days": [
+        "2026-12-26"
+      ],
+      "kind": "theatre",
+      "time": "16:00",
+      "venue": "Moda Sahnesi Büyük Salon",
+      "area": "Kadıköy",
+      "price": "720 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/bir-kadinin-kavgalari-ve-donusumleri/18981129",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/bir-kadinin-kavgalari-ve-donusumleri",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/bir-kadinin-kavgalari-ve-donusumleri-202510295836f19fc49b5b8546f28f9c5d252f0f7c05.jpg"
+    },
+    {
+      "title": "12 Numaralı Adam",
+      "days": [
+        "2026-12-26"
+      ],
+      "kind": "theatre",
+      "time": "20:30",
+      "venue": "Kadıköy Eğitim Sahnesi",
+      "area": "Kadıköy",
+      "price": "1.200 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/12-numarali-adam/18812123",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/12-numarali-adam",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/12-numarali-adam-20245141433474ae605ecebac4329a72ff4d61bb71a20.jpg"
+    },
+    {
+      "title": "Ahiret Live",
+      "days": [
+        "2026-12-26"
+      ],
+      "kind": "theatre",
+      "time": "20:30",
+      "venue": "Tiyatro Akla Kara Kadıköy Sahnesi",
+      "area": "Kadıköy",
+      "price": "1.108 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/ahiret-live/18877366",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/ahiret-live",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ahiret-live-20261021143117eef6dbd0bc66439180266681652de451.png"
+    },
+    {
+      "title": "Bir Kadının Kavgaları ve Dönüşümleri",
+      "days": [
+        "2026-12-26"
+      ],
+      "kind": "theatre",
+      "time": "20:30",
+      "venue": "Moda Sahnesi Büyük Salon",
+      "area": "Kadıköy",
+      "price": "720 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/bir-kadinin-kavgalari-ve-donusumleri/18952633",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/bir-kadinin-kavgalari-ve-donusumleri",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/bir-kadinin-kavgalari-ve-donusumleri-202510295836f19fc49b5b8546f28f9c5d252f0f7c05.jpg"
+    },
+    {
+      "title": "Brave Stars Çocuk Tiyatro Oyunu",
+      "days": [
+        "2026-12-27"
+      ],
+      "kind": "theatre",
+      "time": "13:00",
+      "venue": "Kadıköy Eğitim Sahnesi",
+      "area": "Kadıköy",
+      "price": "554 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/brave-stars/18461180",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/brave-stars",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/brave-stars-2026112320126dbd8a4965dfe4decadc7458756041b89.jpg"
+    },
+    {
+      "title": "Küçük Kara Balık",
+      "days": [
+        "2026-12-27"
+      ],
+      "kind": "theatre",
+      "time": "13:00",
+      "venue": "Caddebostan Kültür Merkezi B Salonu",
+      "area": "Kadıköy",
+      "price": "672 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/kucuk-kara-balik-bkt/18930172",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/kucuk-kara-balik-bkt",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/kucuk-kara-balik-20221212172546.png"
+    },
+    {
+      "title": "Brave Stars Çocuk Tiyatro Oyunu",
+      "days": [
+        "2026-12-27"
+      ],
+      "kind": "theatre",
+      "time": "15:00",
+      "venue": "Kadıköy Eğitim Sahnesi",
+      "area": "Kadıköy",
+      "price": "554 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/brave-stars/18461181",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/brave-stars",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/brave-stars-2026112320126dbd8a4965dfe4decadc7458756041b89.jpg"
+    },
+    {
+      "title": "Küçük Kara Balık",
+      "days": [
+        "2026-12-27"
+      ],
+      "kind": "theatre",
+      "time": "15:00",
+      "venue": "Caddebostan Kültür Merkezi B Salonu",
+      "area": "Kadıköy",
+      "price": "672 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/kucuk-kara-balik-bkt/18930171",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/kucuk-kara-balik-bkt",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/kucuk-kara-balik-20221212172546.png"
+    },
+    {
+      "title": "Bir Kadının Kavgaları ve Dönüşümleri",
+      "days": [
+        "2026-12-27"
+      ],
+      "kind": "theatre",
+      "time": "16:00",
+      "venue": "Moda Sahnesi Büyük Salon",
+      "area": "Kadıköy",
+      "price": "720 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/bir-kadinin-kavgalari-ve-donusumleri/18952634",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/bir-kadinin-kavgalari-ve-donusumleri",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/bir-kadinin-kavgalari-ve-donusumleri-202510295836f19fc49b5b8546f28f9c5d252f0f7c05.jpg"
+    },
+    {
+      "title": "Othello! Seyircili İntikam Provası",
+      "days": [
+        "2026-12-27"
+      ],
+      "kind": "theatre",
+      "time": "18:30",
+      "venue": "Moda Sahnesi",
+      "area": "Kadıköy",
+      "price": "831 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/othello-seyircili-intikam-provasi/18807378",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/othello-seyircili-intikam-provasi",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/othello-seyircili-intikam-provasi-202331215297.jpg"
+    },
+    {
+      "title": "9/8'lik Kıyamet",
+      "days": [
+        "2026-12-27"
+      ],
+      "kind": "theatre",
+      "time": "20:30",
+      "venue": "Moda Sahnesi Büyük Salon",
+      "area": "Kadıköy",
+      "price": "831 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/9-8lik-kiyamet/18756212",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/9-8lik-kiyamet",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/98lik-kiyamet-202592317351634c9c5e5811d4232bf53ddb2b673f38f.png"
+    },
+    {
+      "title": "Abdullah, Konuş!",
+      "days": [
+        "2026-12-28"
+      ],
+      "kind": "theatre",
+      "time": "18:30",
+      "venue": "Moda Sahnesi Stüdyo Sahne",
+      "area": "Kadıköy",
+      "price": "554 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/abdullah-konus/18918532",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/abdullah-konus",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/abdullah-konus-2026941038420b5c63447b114f5cbc523a12902e7faf.jpg"
+    },
+    {
+      "title": "Çatıya Tıklatma",
+      "days": [
+        "2026-12-28"
+      ],
+      "kind": "theatre",
+      "time": "20:30",
+      "venue": "Moda Sahnesi Büyük Salon",
+      "area": "Kadıköy",
+      "price": "831 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/catiya-tiklatma/18756219",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/catiya-tiklatma",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/catiya-tiklatma-202691104628652b7fbcb8224a21b886b849766d8c3e.jpg"
+    },
+    {
+      "title": "12 Öfkeli Adam",
+      "days": [
+        "2026-12-29"
+      ],
+      "kind": "theatre",
+      "time": "18:30",
+      "venue": "Moda Sahnesi",
+      "area": "Kadıköy",
+      "price": "887 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/on-iki-ofkeli-adam/18794943",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/on-iki-ofkeli-adam",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/12-ofkeli-adammoda-2023121613195399098839d2148f3b474aa455a9cb673.jpeg"
+    },
+    {
+      "title": "Çatıya Tıklatma",
+      "days": [
+        "2026-12-29"
+      ],
+      "kind": "theatre",
+      "time": "20:30",
+      "venue": "Moda Sahnesi Büyük Salon",
+      "area": "Kadıköy",
+      "price": "831 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/catiya-tiklatma/18756220",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/catiya-tiklatma",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/catiya-tiklatma-202691104628652b7fbcb8224a21b886b849766d8c3e.jpg"
+    },
+    {
+      "title": "Fındıkkıran'ın Sihirli Dünyası",
+      "days": [
+        "2026-12-30"
+      ],
+      "kind": "theatre",
+      "time": "18:30",
+      "venue": "Kadıköy Eğitim Sahnesi",
+      "area": "Kadıköy",
+      "price": "822 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/findikkiranin-sihirli-dunyasi/18585577",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/findikkiranin-sihirli-dunyasi",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/findikkiranin-sihirli-dunyasi-202591913576b772298e7edf4c25a2ad4c83e9232501.jpg"
+    },
+    {
+      "title": "Bozkır - Payidar Muhtar",
+      "days": [
+        "2026-12-30"
+      ],
+      "kind": "theatre",
+      "time": "20:30",
+      "venue": "Moda Sahnesi Büyük Salon",
+      "area": "Kadıköy",
+      "price": "831 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/bozkir-tiyatro-oyunu/18877379",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/bozkir-tiyatro-oyunu",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/bozkir-20264181931165fdffe0771e047c492d8f3f3159870a6.jpg"
+    },
+    {
+      "title": "Fındıkkıran'ın Sihirli Dünyası",
+      "days": [
+        "2026-12-30"
+      ],
+      "kind": "theatre",
+      "time": "20:30",
+      "venue": "Kadıköy Eğitim Sahnesi",
+      "area": "Kadıköy",
+      "price": "822 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/findikkiranin-sihirli-dunyasi/18585578",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/findikkiranin-sihirli-dunyasi",
+      "owned": false,
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/findikkiranin-sihirli-dunyasi-202591913576b772298e7edf4c25a2ad4c83e9232501.jpg"
     }
   ],
   "cinemas": [],
